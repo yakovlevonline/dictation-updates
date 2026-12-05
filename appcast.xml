@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.51</title>
+            <pubDate>Sat, 05 Dec 2026 18:20:21 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.51</sparkle:version>
+            <sparkle:shortVersionString>3.2.51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Понятные фильтры и компактные очереди
+
+- Активные фильтры моделей выделяются зелёным. Кнопка сброса появляется жёлтой, а режим распознавания выбирается в таком же меню, как язык.
+- В транскрибации крупные облачные плашки заменены компактными кнопками. Подтверждённый статус открывает соответствующее облако.
+- В синхронизации копирование, Finder и облака собраны рядом. Время отправки показано под кнопкой каждого диска.
+- Кнопка «Копировать текст» совпадает по высоте с соседними действиями. Этапы транскрибации открываются отдельной кнопкой.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.51/Dictation-3.2.51-AppleSilicon.zip" length="55405183" type="application/octet-stream" sparkle:edSignature="+8/m6s89HRZO2eo6dcNsTmY0z5Sw/3Hiby4TRikO/P++Gi1tlU9BgiXe1LicN6utelzjLSZiDncgbIjooVRYAg=="></enclosure>
+        </item>
+        <item>
             <title>3.2.50</title>
             <pubDate>Sat, 05 Dec 2026 17:46:53 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,12 +30,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.50</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Копирование текста в одно нажатие
+            <description sparkle:format="markdown"># Копирование текста в одно нажатие
 
 - В очереди транскрибации и в верхней части окна результата появилась кнопка «Копировать текст». Она копирует всю расшифровку без таймкодов.
 - В очереди синхронизации можно скопировать содержимое TXT или Markdown целиком. В истории и редакторе диктовок кнопка копирования выделена зелёным и получила одинаковую иконку.
 - Диктовка проверяет обновления по подписанному списку на отдельном адресе GitHub. Если соединение прерывается, приложение один раз повторяет проверку по прежнему адресу.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.50/Dictation-3.2.50-AppleSilicon.zip" length="55400441" type="application/octet-stream" sparkle:edSignature="ISKNliVuD0no1URIzzghX0dOc/6/dcJBulsfivyLkPMk+EfEJ6gyhDZfSXFjmVZrUlGAyJ/HeC5pOx2N/FPLAA=="></enclosure>
         </item>
         <item>
@@ -1148,6 +1165,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IWf4Bi4/V6c06Deh8daTwvg9IdDWt4Cn0S5vP7fwXYFP2mbkfMbNv5zFtUmlVibg1b0gzqK8H7Y2DkLqXcfQAw==
-length: 153003
+edSignature: sZAAmXqo2wGP0QUQHZvYBUYV3tO/Cmi+hu5EBh51SIK3A3S+Nr+bNur352M2WBduKMcsFSlBr9/X8I7x2iMqDw==
+length: 154890
 -->
