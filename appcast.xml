@@ -1,0 +1,1137 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Диктовка — обновления</title>
+        <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
+        <description>Подписанный канал обновлений Диктовки</description>
+        <item>
+            <title>3.2.49</title>
+            <pubDate>Sat, 05 Dec 2026 17:09:09 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.49</sparkle:version>
+            <sparkle:shortVersionString>3.2.49</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Фильтры моделей и компактная транскрибация
+
+- Три сборки GigaAM Multilingual v2 стоят в начале доступных загрузок. Их движок устанавливается один раз и используется всеми тремя сборками.
+- Каталог моделей можно отфильтровать по языку, режиму, многоязычности и рекомендациям. Поле поиска языка получает фокус при открытии.
+- В очереди транскрибации и окне результата рядом со статусами загрузки появились кнопки Яндекса и Google Drive.
+- Модель, язык и имя файла в блоке «Добавить запись» выровнены. Формат результата и подсказка о таймкодах находятся под настройками.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.49/Dictation-3.2.49-AppleSilicon.zip" length="55376317" type="application/octet-stream" sparkle:edSignature="LFMPfE9kLu4oeujRmpS2O5uA95W2WjxFYA2eRNvlo9pH3rmvl/TS/yx3VgbArg4/XkQavW+dgYOedRR/9mZUCQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.48</title>
+            <pubDate>Sat, 05 Dec 2026 16:24:41 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.48</sparkle:version>
+            <sparkle:shortVersionString>3.2.48</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Языки распознавания и GigaAM Multilingual v2
+
+- Карточки моделей показывают поддерживаемые языки. Под списком можно выбрать язык распознавания по умолчанию или автоопределение, если модель его поддерживает.
+- GigaAM Multilingual v2 доступна в трёх сборках. Она распознаёт речь на 21 языке после окончания диктовки и обрабатывает записи, файлы и ссылки локально.
+- Для файла или ссылки язык можно указать отдельно. Новые задания используют поддерживаемый язык из общих настроек, если отдельный язык не задан.
+- После запуска файла, ссылки или записи на Mac панель плавно прокручивается, чтобы показать источник и новое задание в очереди.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.48/Dictation-3.2.48-AppleSilicon.zip" length="79878796" type="application/octet-stream" sparkle:edSignature="yTZ04Xk2N+uQICsFAPhmpWt35RZYTnCfKRV7pMLNkF3CEN7l4to2M533RrWbHCmB5XF1ZjdQIjXecMWDjYdlBA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.47</title>
+            <pubDate>Sat, 05 Dec 2026 04:48:24 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.47</sparkle:version>
+            <sparkle:shortVersionString>3.2.47</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Сохранение настроек и пользовательский словарь
+
+- Стрелка рядом с кнопкой «Сохранить» отменяет правки во всех разделах и оставляет окно настроек открытым.
+- Модель, язык, автоматическое имя записи и автоотправка на каждый диск применяются после сохранения настроек.
+- Словарь учитывает слитное написание, пробелы и дефисы в добавленных фразах. Для одного термина можно добавить несколько вариантов распознавания.
+- Очередь отправки показывает дату и время загрузки отдельно для каждого облака. У одного файла могут быть кнопки Яндекса и Google Drive.
+- Формат отправки общий для диктовок и транскрибаций. Доступны TXT и Markdown, с таймкодами и без. Запись из истории можно отправить вручную или открыть для повторного распознавания в «Транскрибации».
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.47/Dictation-3.2.47-AppleSilicon.zip" length="55315379" type="application/octet-stream" sparkle:edSignature="zMB9xRj9iUIhRYtQftT2/cSoBeceA4U5Yx3YqcauEkmUyp9e+81ybmfRRtrJ/XloLBz3PyjFgT/fVbO6pG5pCg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.46</title>
+            <pubDate>Fri, 04 Dec 2026 23:10:25 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.46</sparkle:version>
+            <sparkle:shortVersionString>3.2.46</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Щелчок Bluetooth после начала захвата
+
+- При записи через Bluetooth щелчок запускается после получения первого аудиопакета. Воспроизведение сигнала идёт параллельно с записью.
+- В проверке на Soundcore Liberty 5 Pro ранний щелчок вызывал команду Play после остановки микрофона. При новом порядке гарнитура в контрольной пробе эту команду не отправляла.
+- Приложение сохраняет поступающее аудио с первого пакета. Время его получения после простоя зависит от Bluetooth-гарнитуры.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.46/Dictation-3.2.46-AppleSilicon.zip" length="55218116" type="application/octet-stream" sparkle:edSignature="2WZ77PeKo6x7eZndPWmEt4sL8z0A+UZ2dMI7zTeBstrYJStIIg5BAVrJoxzlsTy/1TYf/hZdvwjDXTJ/brK8Dg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.45</title>
+            <pubDate>Fri, 04 Dec 2026 22:17:57 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.45</sparkle:version>
+            <sparkle:shortVersionString>3.2.45</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Быстрый старт записи с Bluetooth
+
+- При запуске с Bluetooth стартовый щелчок запрашивается одновременно с подключением микрофона. Воспроизведение сигнала идёт параллельно с захватом.
+- Запись начинается с первого пакета аудио, который передаёт гарнитура. Приложение сохраняет поступающие данные сразу. Если Bluetooth ещё переключает режим, первые пакеты могут содержать тишину.
+- Настройка паузы Bluetooth-микрофона между записями находится в «Продвинутых».
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.45/Dictation-3.2.45-AppleSilicon.zip" length="55219740" type="application/octet-stream" sparkle:edSignature="GQ3vflQDw9zGzn7Z1SQsZaLGUbC9b+GHJsw/2KjWPyXF8dywV3xsI2hCTksVdC/8+vW4Mrn8zl440hyQczONDw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.44</title>
+            <pubDate>Fri, 04 Dec 2026 22:00:57 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.44</sparkle:version>
+            <sparkle:shortVersionString>3.2.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Пауза Bluetooth-микрофона между записями
+
+- В «Продвинутых» появился включённый по умолчанию переключатель «Оставлять Bluetooth-микрофон на паузе между записями». Снимите галочку и нажмите «Сохранить», чтобы закрывать поток после каждой записи.
+- После остановки аудиовход приостанавливается, а буферы записи освобождаются. Настроенный поток можно использовать для следующей записи. На паузе приложение не получает звук.
+- При повторном запуске панель показывает подключение до готовности входа. Затем звучит выбранный стартовый сигнал. Время подключения после простоя зависит от Bluetooth-гарнитуры.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.44/Dictation-3.2.44-AppleSilicon.zip" length="55214892" type="application/octet-stream" sparkle:edSignature="NN9jFnGgkb5JeJgn8n84pOYjBrWzPomVf6zYZfvmBKFWukWpWqVXK4g1WIT23VcVRo8ihKh1rJIgyKccfIHsBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.43</title>
+            <pubDate>Fri, 04 Dec 2026 21:12:00 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.43</sparkle:version>
+            <sparkle:shortVersionString>3.2.43</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Индикатор подключения и сигнал готовности Bluetooth
+
+- При запуске записи основная и компактная панели показывают индикатор подключения микрофона.
+- При запуске Bluetooth начальные пакеты цифровой тишины больше не вызывают преждевременный щелчок. Сигнал звучит после готовности входа, а первые полученные фрагменты речи сохраняются.
+- Если гарнитура передаёт цифровую тишину в тихой комнате, предусмотрен ограниченный период ожидания готовности. Микрофон открывается по запросу записи.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.43/Dictation-3.2.43-AppleSilicon.zip" length="55204121" type="application/octet-stream" sparkle:edSignature="qevGOXwalnHRbm5eccRh4ZE/+gV2+JXH8E7FOSiJRX+kaCJNZ6IbjugH9WoM4/3sRUoPEn5AoMNDN/5HIXq0Ag=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.42</title>
+            <pubDate>Fri, 04 Dec 2026 20:29:42 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.42</sparkle:version>
+            <sparkle:shortVersionString>3.2.42</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Сигнал записи и открытие папки Яндекс Диска
+
+- Убраны паузы перед щелчком для Bluetooth. Сигнал воспроизводится сразу, как только микрофон готов к записи.
+- Первые пакеты, помеченные Bluetooth-аудиомодулем как тишина, сами по себе не завершают подключение. Первый рабочий пакет сохраняется и даёт сигнал готовности.
+- Кнопка «Яндекс» в очереди и карточке транскрибации открывает папку назначения на Яндекс Диске в браузере без скачивания TXT.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.42/Dictation-3.2.42-AppleSilicon.zip" length="55198958" type="application/octet-stream" sparkle:edSignature="MutX3ISH3nElk/pgFpPgZ8ZlDa759jyNIBM5BeRSSHhMWJMMonFe7eIThjw389C6LJVXTQLWFOzjFHQ02W55BQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.41</title>
+            <pubDate>Fri, 04 Dec 2026 19:53:10 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.41</sparkle:version>
+            <sparkle:shortVersionString>3.2.41</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Понятная очередь отправки и устойчивое сохранение TXT
+
+- При отправке TXT виден индикатор ожидания или загрузки. Ручной повтор появляется при ошибке, когда он доступен. Для проблем с подключением, папкой или файлом показана причина и следующее действие.
+- Действие «Не отправлять» останавливает будущую отправку конкретной записи и запоминается после перезапуска. Позже отправку можно запустить из карточки. Статус доставки учитывает актуальное имя TXT и выбранную папку.
+- Кнопка Finder в очереди выделяет доставленный локальный TXT. Кнопка «Яндекс» запрашивает ссылку на конкретный загруженный файл. Папка по-прежнему открывается из настроек подключения.
+- Шаги настройки папок выделены. Формат и переключатели автоотправки применяются после «Сохранить». Включённая автоотправка транскрибаций выделена зелёным.
+- Если macOS запрашивает доступ к сохранённому подключению Яндекса после обновления, нажмите «Разрешить доступ…». После подтверждения остановленные из-за подключения отправки продолжатся.
+- Повреждённые индексы сохраняются для восстановления. Сбой сохранения пары TXT оставляет доступным повтор. Если процесс транскрибации перестаёт отвечать, очередь может продолжить работу со следующим заданием.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.41/Dictation-3.2.41-AppleSilicon.zip" length="55203848" type="application/octet-stream" sparkle:edSignature="/ZyxywSGGgxrAFOkriZ0LNMF+NSi3DrxoWDf4fALh69PZnrCRrExg8liM6xv41Qy3WhgjSqk0kBqNWm/2AsjBw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.40</title>
+            <pubDate>Fri, 04 Dec 2026 19:08:24 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.40</sparkle:version>
+            <sparkle:shortVersionString>3.2.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Возврат к записи и статусы отправки
+
+- После остановки записи, начатой в «Транскрибации», открывается этот же раздел. В окне завершения видны длительность и название. Распознавание начинается сразу, а выбранное имя применяется к аудио и TXT перед отправкой.
+- В списке и в окне записи готовность текста и выгрузка показаны отдельно. Отсюда можно отправить TXT, повторить попытку или открыть папку на Яндекс Диске после подтверждённой загрузки.
+- После входа в Яндекс появляется окно подтверждения папки. В настройках также выделена кнопка подтверждения. Кнопки открытия папок подписаны, а действия записи выровнены.
+- Для новых настроек автоматически отправляются результаты из «Транскрибации». Обычные диктовки остаются на Mac, пока их автоотправка выключена. Уже выбранные значения сохраняются.
+- Уведомления о микрофоне и звуке компьютера получили непрозрачный фон. Перемещение панели сохраняет её положение сразу и сохраняет текущие правки настроек.
+- Сигнал начала записи использует подготовку аудиовыхода перед воспроизведением и одну повторную попытку, если воспроизведение не запустилось.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.40/Dictation-3.2.40-AppleSilicon.zip" length="55155642" type="application/octet-stream" sparkle:edSignature="m6DMVKJYS/ap1HCWEiyBjGYi0sM9AXmjf5vprfOdg5Mgy0mRZSTcZNL1QleR7Uo41uL/JOh2dB7mEclylFu1AA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.39</title>
+            <pubDate>Fri, 04 Dec 2026 18:33:12 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.39</sparkle:version>
+            <sparkle:shortVersionString>3.2.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Выгрузка на Яндекс Диск и сигнал записи
+
+- Папка на Mac и папка на Яндекс Диске настраиваются отдельно. Предлагаемая папка на Mac создаётся после подтверждения. Рядом с облачным путём есть кнопка открытия папки на Диске.
+- Автоотправка ставит TXT в очередь сразу после распознавания. Очередь отдельно показывает сохранение на Mac, ожидание и подтверждённую загрузку в облако.
+- Кнопка «Проверить и загрузить…» сверяет имеющиеся TXT с выбранной папкой в облаке. Она отправляет отсутствующие файлы после подтверждения и пропускает конфликты имён.
+- При просмотре настроек доступ к сохранённому подключению проверяется в фоне. Если требуется разрешение macOS, приложение сначала объясняет его назначение. Переподключение и отключение аккаунта требуют подтверждения.
+- Кнопка «Запустить запись» перенесена влево. Модель и язык в «Транскрибации» сохраняются сразу. Для сигнала начала записи добавлено время на пробуждение Bluetooth при первом запуске и после минуты простоя.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.39/Dictation-3.2.39-AppleSilicon.zip" length="55115981" type="application/octet-stream" sparkle:edSignature="//1JdWzp3qBI7pjvn/ZUqEekXAwK2KM61vMq8R+oJ+V3xAllT27PIeP568EeVl7MlyjTKT7brLiOt3hDUr5qBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.38</title>
+            <pubDate>Fri, 04 Dec 2026 17:49:11 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.38</sparkle:version>
+            <sparkle:shortVersionString>3.2.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Понятный запуск транскрибации и отправка на Диск
+
+- Файлы с Mac, ссылки и запись с микрофона теперь в отдельных карточках. Перетаскивание файла и вставка ссылки только готовят задание. Обработка начинается по кнопке «Запустить».
+- Карандаш переименовывает запись и оба сохранённых TXT. Исходное название видно в карточке. Корзина на панели просит подтвердить удаление.
+- В настройках Яндекс Диска видны логин, выбранная папка и результат обновления списка. Облачная папка открывается прямо из приложения, а повторный вход в тот же аккаунт сохраняет выбор.
+- Очередь показывает, ждёт ли TXT отправки, записан ли он на Mac или загружен в облако. Можно открыть место, куда попал файл.
+- Кнопка с облаком на панели поясняет, будет ли отправлен TXT текущей записи. Настройки показывают, когда станет доступна кнопка «Сохранить».
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.38/Dictation-3.2.38-AppleSilicon.zip" length="55027347" type="application/octet-stream" sparkle:edSignature="OI4oU44P+AWVrV2wNZlbkC1GSW22XykCjx9IZek2lLqZBYxJLnSwc5dXaMR3Ee8zlkI8z4h7t2gxUY42MZ2cDw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.37</title>
+            <pubDate>Fri, 04 Dec 2026 16:47:09 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.37</sparkle:version>
+            <sparkle:shortVersionString>3.2.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Подключение Яндекс Диска и быстрый старт записи
+
+- Яндекс Диск можно подключить в настройках через браузер. Диктовка запрашивает доступ к своей папке на Диске.
+- Запись начинается с первых аудиопакетов. Пока модель загружается, звук уже сохраняется.
+- На свёрнутой панели появилась кнопка закрепления. Можно отпустить клавишу и продолжить запись.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.37/Dictation-3.2.37-AppleSilicon.zip" length="54967452" type="application/octet-stream" sparkle:edSignature="G+ljKwaztI/EwcCsovBfFNxNdVLj/+FxKWggFWAy7gLBbU/YuvBtgBcj4a1f4KhOLhVhlEFlOsUpYylB+QraDA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.36</title>
+            <pubDate>Fri, 04 Dec 2026 14:58:22 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.36</sparkle:version>
+            <sparkle:shortVersionString>3.2.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Одно предложение на версию
+
+- Диктовка автоматически предлагает каждую новую версию один раз. После закрытия окна следующая фоновая проверка той же версии пройдёт тихо, в том числе после перезапуска приложения.
+- Доступную версию можно открыть в любой момент кнопкой «Проверить обновления».
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.36/Dictation-3.2.36-AppleSilicon.zip" length="54959240" type="application/octet-stream" sparkle:edSignature="scLbaJLyM8CrIv+DsGWDcEmhNd7MASheUkoscWHc8h6ZKGZcqWHJvW2Uf/MbrKSC+oY7RNM2FrMI0NqZ4a9iBA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.35</title>
+            <pubDate>Fri, 04 Dec 2026 14:50:44 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.35</sparkle:version>
+            <sparkle:shortVersionString>3.2.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Автоматическая проверка обновлений
+
+- При первом запуске каждой версии Диктовка проверяет обновления в фоне. Затем проверка проходит примерно раз в час, пока приложение запущено.
+- Когда найдена новая версия, окно обновления видно и при свёрнутой панели. Если идёт запись или распознавание, окно дождётся завершения работы.
+- В настройках видно, когда началась проверка и чем она завершилась. Скачивание и установка по-прежнему требуют подтверждения.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.35/Dictation-3.2.35-AppleSilicon.zip" length="54955568" type="application/octet-stream" sparkle:edSignature="T0zdj8oukTEDWVm/7YiiUKylil/ZSgw/APt0ZNt+EuI0VpeqSPw3i1GeDtTw2r3ngoniXjON/Z5R2OWEUjewBg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.34</title>
+            <pubDate>Fri, 04 Dec 2026 14:35:44 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.34</sparkle:version>
+            <sparkle:shortVersionString>3.2.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Микрофон Bluetooth и сигнал начала записи
+
+- При выборе Bluetooth-микрофона Диктовка получает звук напрямую через вход Core Audio. Перед сигналом готовности приложение даёт гарнитуре время переключиться в режим записи.
+- Сигнал начала записи и предпрослушивание идут на выбранный в macOS выход. Для Bluetooth добавлена короткая пауза перед сигналом, чтобы гарнитура успела начать воспроизведение.
+- Если Bluetooth-микрофон передаёт только тишину, Диктовка показывает предупреждение. Запись продолжается.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.34/Dictation-3.2.34-AppleSilicon.zip" length="54954211" type="application/octet-stream" sparkle:edSignature="a2krqwb+jch97stKZQshOR1DtChsAsWVv1PGfBZ6ShyEoXCkcaxV0vW6GudsqCdnzRA2w+dnnBcQ4VMrZxnZCQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.33</title>
+            <pubDate>Fri, 04 Dec 2026 14:18:55 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.33</sparkle:version>
+            <sparkle:shortVersionString>3.2.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Проверка разрешений после обновления
+
+- После обновления Диктовка открывает панель и настройки. Приложение само проверяет микрофон, универсальный доступ и горячие клавиши и последовательно запрашивает недостающие разрешения.
+- После выдачи разрешения в macOS Диктовка возвращается к настройке. Окно перезапуска появляется автоматически, при активной записи оно ждёт её окончания.
+- Сигнал начала записи по умолчанию выключен. Начальная громкость составляет 20%. Для выключенного сигнала прежние стандартные 35% обновятся до 20%.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.33/Dictation-3.2.33-AppleSilicon.zip" length="54947333" type="application/octet-stream" sparkle:edSignature="AarDJQQQAtoAqHXGj5Wd48N6XdwmkmEygpDdjhDy7I/3F/TPe1KtRZtftpKC+oKAYtqipP9G2iu0ogM1QWlpCw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.32</title>
+            <pubDate>Fri, 04 Dec 2026 13:56:47 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.32</sparkle:version>
+            <sparkle:shortVersionString>3.2.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Разрешения, нижняя панель и хранение истории
+
+- После микрофона и универсального доступа Диктовка запрашивает горячие клавиши и автоматически предлагает перезапуск. Запрос и статус снова в блоке обязательных настроек.
+- Шестерёнка на нижней панели открывает настройки. При ошибке рядом появляется отдельный красный значок с подробностями и действием для восстановления.
+- В «Продвинутых» можно отрегулировать громкость сигнала начала записи и прослушать его на выбранном уровне.
+- В «Истории» появились отдельные блоки для хранения, управления записями и автоочистки. Папка хранения общая с разделом «Общие».
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.32/Dictation-3.2.32-AppleSilicon.zip" length="54945912" type="application/octet-stream" sparkle:edSignature="iuyR16+7X9tt7EycNyHarI1h7rPYyDD9/+giVnwgm5sCpvaabI50oVcJTRyQsUnlDNr59YyX7CbwuaZN5T9mCg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.31</title>
+            <pubDate>Fri, 04 Dec 2026 13:39:02 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.31</sparkle:version>
+            <sparkle:shortVersionString>3.2.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Восстановление разрешений после установки
+
+- После микрофона и универсального доступа Диктовка снова предлагает перезапуск, даже если macOS ещё не подтверждает доступ к удержанию. После перезапуска Диктовка возвращается к настройке.
+- Обычное сочетание клавиш и удержание показаны отдельно. Если удержание ещё не заработало, его можно настроить отдельно или продолжить первым запуском с обычным сочетанием.
+- Красная плашка появляется, если уже подключённая клавиша удержания перестала работать. Кнопка в плашке запускает восстановление по причине сбоя.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.31/Dictation-3.2.31-AppleSilicon.zip" length="54937490" type="application/octet-stream" sparkle:edSignature="EBAa5Z1MVv84gtUCvmuV+WinL7hvZc3FCkhwN+f0N9lYl2BJaVmmkMM16WIi4UcQCocQHNVvo430kfZiuYRjCw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.30</title>
+            <pubDate>Fri, 04 Dec 2026 13:15:12 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.30</sparkle:version>
+            <sparkle:shortVersionString>3.2.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Сигнал записи, словарь и восстановление удержания
+
+- В «Продвинутых» можно включить тихий сигнал начала записи. Доступны пять коротких звуков с предварительным прослушиванием.
+- Сигнал звучит, когда обычная диктовка или запись в «Транскрибации» действительно началась. По умолчанию сигнал выключен.
+- Правила словаря показаны компактными тегами. Под полями есть примеры точной замены и исправления похожих слов на латинице.
+- Настройки запуска и истории теперь в начале раздела «Продвинутые». Повторное распознавание находится сразу после настройки чисел, эксперименты внизу.
+- Несохранённые изменения отмечены красным в шапке. Кнопка сохранения выделена жёлтым, а содержимое остаётся на месте.
+- Если удержание клавиши перестало работать, в настройках остаётся подсказка с кнопкой для разрешения macOS, перезапуска или переподключения клавиши.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.30/Dictation-3.2.30-AppleSilicon.zip" length="54939490" type="application/octet-stream" sparkle:edSignature="R2utr0nntSRnAdSIjmn9EhkzAVI0MXqpsNknmbLzZlArO2bInEH33K5I8Di+oZ0Mt7/iYj4asPB+t2Grs1rWAA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.29</title>
+            <pubDate>Fri, 04 Dec 2026 12:49:08 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.29</sparkle:version>
+            <sparkle:shortVersionString>3.2.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Продвинутые настройки и пользовательский словарь
+
+- Обработка текста и параметры распознавания перенесены в раздел «Продвинутые».
+- Пользовательский словарь исправляет имена и термины в готовой диктовке и транскрибации. Можно задать правильное написание и вариант, который выдаёт модель.
+- В настройках запуска можно включить автозапуск при входе в macOS, скрыть панель при запуске и управлять значком в строке меню.
+- Через час записи появляется предупреждение, а таймер становится красным. Запись продолжается, выберите другой порог или отключите предупреждение в разделе «Продвинутые».
+- «История» и «Продвинутые» используют одно правило автоочистки. При первой установке сохраняются последние 15 обычных диктовок. Можно изменить лимит, выбрать срок или отключить автоочистку. При обновлении сохраняется прежний выбор.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.29/Dictation-3.2.29-AppleSilicon.zip" length="54910113" type="application/octet-stream" sparkle:edSignature="vEuZ8ENSuJu330tFFzwGkhLGR05YPTabMsPlzZXGPO7zhljf13eU8LP+EvASJ26ZKqzuWbGk1wENkVErgvbABA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.28</title>
+            <pubDate>Fri, 04 Dec 2026 12:29:10 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.28</sparkle:version>
+            <sparkle:shortVersionString>3.2.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Скачивание моделей и просмотр расшифровок
+
+- Если модели для файлов и ссылок ещё не установлены, «Транскрибация» выделяет этот шаг жёлтым. Рядом с выбранной моделью видны её размер и кнопка «Скачать».
+- В настройках и при первом запуске обязательные шаги и предупреждения выделены жёлтым, ошибки — красным, а готовность — зелёным.
+- В расшифровке нажатие на строку переводит плеер к её таймкоду. В режиме «Без таймкодов» подсвечивается текущий фрагмент.
+- Кнопки в предпросмотре показывают оба TXT и исходник в Finder. Исходники, сохранённые приложением, получают то же имя, что и расшифровка. Markdown сохраняется рядом с TXT.
+- Готовый текст можно отправить вручную в настроенные облака. Формат отправки можно выбирать при выключенной автоотправке.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.28/Dictation-3.2.28-AppleSilicon.zip" length="54856688" type="application/octet-stream" sparkle:edSignature="5GIKL7dFZEsUlGWg9pAtUA3b25Jyn4W5ioa/drvUvASplFatXtLtLI+9YaVp0v8kTWS4Q7DP0OHpJfP4nnlJCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.27</title>
+            <pubDate>Fri, 04 Dec 2026 11:50:13 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.27</sparkle:version>
+            <sparkle:shortVersionString>3.2.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Компактное хранение записей на Mac
+
+- Новые записи из блока «Записать на Mac» автоматически сжимаются в FLAC после остановки. Если проверка сжатого файла не проходит, исходный WAV сохраняется.
+- У уже сохранённой записи на Mac откройте меню «…» и выберите «Сжать исходник в FLAC». Текст и таймкоды остаются доступны. При необходимости аудио можно экспортировать в WAV.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.27/Dictation-3.2.27-AppleSilicon.zip" length="54825199" type="application/octet-stream" sparkle:edSignature="PEqDMz1ijs19XlNpdJ3wJ6/mqzqtJ8fqOKhumAnYsiInrCyiIZ16PMeb0d2HA8VwTQtG0up+yAjqlrO93vA9Dg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.26</title>
+            <pubDate>Fri, 04 Dec 2026 11:26:30 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.26</sparkle:version>
+            <sparkle:shortVersionString>3.2.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Выбор микрофона и модели для записи
+
+- В блоке «Записать на Mac» можно выбрать микрофон и модель распознавания. Для файлов и ссылок действует свой выбор модели.
+- Во время записи появляется небольшая плавающая панель с таймером, индикатором звука и кнопкой остановки. Расшифровка запускается после остановки.
+- Очередь и история теперь сразу под записью. В её заголовке виден общий размер исходников, которые можно удалить, сохранив оба TXT.
+- Папка задаётся в разделе «Общие → Хранение». Новые исходники и тексты сохраняются в подпапке «Транскрибация», а прежние записи открываются из своих папок.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.26/Dictation-3.2.26-AppleSilicon.zip" length="54812306" type="application/octet-stream" sparkle:edSignature="1BqtHBN7oKrcSIa8HMx5wMzPQ/+qSkVXd9QiXypqwU3EtukFWtzSCvDaIFnFtHikCWj/i24v2bDpXDm3C7hZCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.25</title>
+            <pubDate>Fri, 04 Dec 2026 06:28:46 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.25</sparkle:version>
+            <sparkle:shortVersionString>3.2.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Запись прямо в «Транскрибации»
+
+- Начинайте запись в разделе «Транскрибация». В блоке записи можно переключать микрофон и звук компьютера, следить за таймером и уровнем звука.
+- После остановки аудио попадает в очередь. Приложение использует выбранную модель и язык, сохраняет обычный TXT и TXT с таймкодами.
+- Кнопка «Транскрибация» на панели подсвечивается, пока открыт этот раздел. Повторное нажатие закрывает окно настроек.
+- В плавающей панели появились видимые подсказки у меню модели, выбора микрофона и кнопок управления черновиком и транскрибацией.
+- При прокрутке очереди подсветка снимается с записи, которая ушла из-под курсора. Кнопки сохраняют собственную реакцию на наведение.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.25/Dictation-3.2.25-AppleSilicon.zip" length="54801957" type="application/octet-stream" sparkle:edSignature="4CTGQNXuMlrKJak+apduc4ho1Xr8DKDW2k+7yg/QNyDUFHO6NTQedfvkxp4hO1TfttWDkWvbIWqLKRUiIDTxDQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.24</title>
+            <pubDate>Fri, 04 Dec 2026 05:57:41 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.24</sparkle:version>
+            <sparkle:shortVersionString>3.2.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Подсказки на панели и очистка исходников
+
+- Значок со строками управляет черновиком во всех режимах панели. Рядом с историей появилась кнопка перехода в «Транскрибацию». Подсказки объясняют действия значков при наведении.
+- Примеры панелей в разделе «Внешний вид» показывают новые значки и остаются статичными.
+- Нажатие на таймкод сразу перемещает ползунок и время плеера, в том числе на паузе. Режим «Без таймкодов» выводит один абзац с сохранённой пунктуацией.
+- В очереди при наведении мягко подсвечивается вся запись. У её кнопок есть собственная подсветка.
+- В разделе «Папка исходников» видны общий размер и число скачанных файлов. Их можно удалить одним действием, сохранив расшифровки и таймкоды.
+- В разделе «Синхронизация» можно выбрать, какие файлы транскрибации отправлять в облако. По умолчанию отправляются оба TXT.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.24/Dictation-3.2.24-AppleSilicon.zip" length="54773163" type="application/octet-stream" sparkle:edSignature="J+LX4elZVTJrXf7U9MmloSZHmYcETRDcJ5JmeOdmEj0lIe5+Oros2Le3RykshK769eWfAhEtbu5tGapuCFGKBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.23</title>
+            <pubDate>Fri, 04 Dec 2026 05:26:38 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.23</sparkle:version>
+            <sparkle:shortVersionString>3.2.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Предпросмотр записей и управление исходниками
+
+- Открывайте расшифровки в приложении. Плеер поддерживает перемотку, выбор скорости и подсветку текущей реплики с прокруткой по таймкодам.
+- Транскрибация сохраняет обычный TXT и TXT с таймкодами за один прогон. В именах файлов для ссылок указан домен источника.
+- Из очереди можно открыть, переименовать и экспортировать запись. Выбор нескольких записей позволяет экспортировать или удалить их вместе.
+- Выбирайте папку для загрузок, смотрите размер исходника и удаляйте скачанную копию, сохраняя расшифровку.
+- В истории диктовок можно включить компактное хранение новых записей в FLAC после распознавания.
+- Исправлена вставка ссылок через ⌘V. Обновлены окна подключения Яндекс Диска и Google Drive по коду устройства.
+- Боковое меню сохраняет положение при переключении разделов. Этапы транскрибации показывают время до секунды и раскрываются по нажатию.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.23/Dictation-3.2.23-AppleSilicon.zip" length="54748834" type="application/octet-stream" sparkle:edSignature="2U6VIYIhO/X9jNUqVYmL2+YkcUL7uHqtJS6uS/l/ycrZpMgJRsEdTKKaZRWwQ5O2Or1ciiHiVgn80nwBP3FlDQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.22</title>
+            <pubDate>Fri, 04 Dec 2026 04:26:56 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.22</sparkle:version>
+            <sparkle:shortVersionString>3.2.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Транскрибация файлов и отправка текста в облако
+
+- Разделы настроек теперь в списке слева. Справа открывается выбранная страница.
+- Кнопка «Т» на основной панели сохраняет настройку черновика для следующей записи.
+- В разделе «Транскрибация» можно добавить аудио, видео или ссылку и сохранить результат в TXT, TXT с таймкодами или Markdown.
+- В разделе «Синхронизация» можно выбрать папки Яндекс Диска и Google Drive и включить автоматическую отправку готового текста.
+- Кнопка «Текст в облако» на панели записи управляет отправкой текущей диктовки.
+- Пики на бегущей дорожке индикатора плавнее переходят между делениями.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.22/Dictation-3.2.22-AppleSilicon.zip" length="54476887" type="application/octet-stream" sparkle:edSignature="eOrRjVXdoxeBetChVe8AsTIzx0kzN9ozlplb1yJzmo9UTV62dXuYIqNoAiGRMT5v6nmlTI/wCnS5Te8dnEuBBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.21</title>
+            <pubDate>Fri, 04 Dec 2026 01:06:17 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.21</sparkle:version>
+            <sparkle:shortVersionString>3.2.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Плавнее индикатор голоса
+
+- Во время записи на обычной панели стало 19 делений, на минималистичной — 9. Уровень обновляется вдвое чаще.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.21/Dictation-3.2.21-AppleSilicon.zip" length="54285466" type="application/octet-stream" sparkle:edSignature="1RICXdlfTCdBF10SuJ9Eo3aay6lKNtyDI0isE1g+E3BprT+DAXMhVDyTNsDlGnPEW8IKC7h091/K5Xeq9wagBA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.20</title>
+            <pubDate>Fri, 04 Dec 2026 00:49:06 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.20</sparkle:version>
+            <sparkle:shortVersionString>3.2.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Быстрый старт и итог диктовки
+
+- Диктовка готова после первого пригодного пакета Bluetooth-микрофона. После простоя модель загружается одновременно с запуском записи.
+- GigaAM v4 распознаёт речь во время записи даже при скрытом черновике. После остановки обрабатывает оставшийся звук и сохраняет итог.
+- Parakeet Ultra использует уже распознанные фрагменты и догоняет оставшийся звук. Для Ultra и GigaAM v4 можно включить полный повторный проход в настройках модели.
+- Минималистичная панель учитывает сохранённый переключатель черновика.
+- В истории свежие записи отображаются сверху.
+- В настройках используемая модель отображается первой. За ней идут установленные, доступные к загрузке и скрытые модели.
+- GigaAM v4 и Parakeet Ultra отмечены как рекомендуемые. GigaAM v4 показывается первой среди предложенных моделей.
+- Подсветка снимается при уходе курсора с элемента. Столбики индикатора показывают пики и паузы голоса.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.20/Dictation-3.2.20-AppleSilicon.zip" length="54285374" type="application/octet-stream" sparkle:edSignature="nFDupCbv3DL/N0MxXFsV+VH/kEEdste/Mc1aabXcd7U6CKJRUzmlTeYqdECine1lucwMvJZ3rQpCZVqbW9X/Aw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.19</title>
+            <pubDate>Thu, 03 Dec 2026 23:23:15 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.19</sparkle:version>
+            <sparkle:shortVersionString>3.2.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Дополнительные модели распознавания
+
+- Тестовая потоковая GigaAM v4 распознаёт русский и английский на Apple Silicon с macOS 14 или новее.
+- В каталоге доступны GigaAM v3 E2E-CTC и E2E-RNN-T для русского и Parakeet TDT 0.6B v3 для 25 языков. Модели загружаются по выбору пользователя.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.19/Dictation-3.2.19-AppleSilicon.zip" length="54330752" type="application/octet-stream" sparkle:edSignature="54pQxC7g2NxZHQh250zRuw/etDJ/PYrvOMapX4eD87JppWVur47Itt3EdLdQx0Cnp+V5M8JDxOKoXAhwP4g7Ag=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.18</title>
+            <pubDate>Fri, 27 Nov 2026 15:16:41 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.18</sparkle:version>
+            <sparkle:shortVersionString>3.2.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Ежедневная очистка истории
+
+- Автоочистка проверяет историю один раз в день около полуночи по времени Mac. Постоянный минутный таймер и ежечасный обход файлов убраны.
+- Дата проверки сохраняется между запусками. Пропущенная проверка выполняется после запуска или пробуждения, когда приложение свободно. Повторный запуск в тот же день не повторяет обход.
+- Во время записи, распознавания, сохранения аудио и других активных операций очистка ждёт. После изменения параметров остаётся минутная пауза на выбор.
+- Срок хранения считается с момента записи: один день — 24 часа. Удаляется весь комплект записи: аудио, готовый и исходный текст, статистика. Пояснения в настройках обновлены.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.18/Dictation-3.2.18-AppleSilicon.zip" length="44540971" type="application/octet-stream" sparkle:edSignature="WLsM7mIEgeBgRE89lgUVsBQg9DXtz+FhftoXNtgTZdi4NKeV0S7DLBwwxKS+v35T2cHhca66CC28FfkCM68tAQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.17</title>
+            <pubDate>Fri, 27 Nov 2026 14:46:07 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.17</sparkle:version>
+            <sparkle:shortVersionString>3.2.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Проверка микрофона одним нажатием
+
+- Вся область дорожки основной панели принимает нажатие, включая промежутки между точками и первый клик в неактивной панели. Перетаскивание окна за кнопку проверки отключено.
+- Режим основной панели переименован в «Сокращенная панель». В разделе свёрнутой панели остаётся «Минималистичная панель». Сохранённые настройки не меняются.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.17/Dictation-3.2.17-AppleSilicon.zip" length="44534630" type="application/octet-stream" sparkle:edSignature="WAhIAZHTV85HreOoKNVLQNEbXh7X1rDlecaICFqzF7ZE/2wc1H8ROy9Z8aoP12fF4MUzYwDFpG9H8hfTc2muCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.16</title>
+            <pubDate>Fri, 27 Nov 2026 14:26:46 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.16</sparkle:version>
+            <sparkle:shortVersionString>3.2.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Единый порядок кнопок записи
+
+- В компактной панели кнопки идут в порядке: стоп, закрепление, текст. Корзина отделена разделителем и находится справа.
+- В минималистичной панели дорожка уменьшена вдвое. Стрелка перед разделителем раскрывает три дополнительные кнопки влево, сохраняя положение корзины у правого края.
+- В основную панель добавлена отмена записи без распознавания — после стопа через разделитель.
+- У выделения дорожки в основной панели скругление 12 pt.
+- «Бегущая дорожка» стоит первой в списке и выбирается при новой установке. Сохранённый выбор пользователей остаётся прежним.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.16/Dictation-3.2.16-AppleSilicon.zip" length="44533670" type="application/octet-stream" sparkle:edSignature="EB/0siGvjjwmSeofl1S6ygwQr8jWDLcCi71gNLrD4+gY6v9FwZtMgtSUED2BxQsraCvBme+reSHKMEvLirG1Dw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.15</title>
+            <pubDate>Fri, 27 Nov 2026 14:12:54 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.15</sparkle:version>
+            <sparkle:shortVersionString>3.2.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Проверка микрофона и возврат в трей
+
+- По клику на дорожку в основной панели можно проверить микрофон, не открывая настройки. Проверка включается отдельной кнопкой и не сохраняет звук.
+- При повторном открытии приложения во время записи показывается текущая панель, дополнительная основная панель не открывается.
+- После завершения или отмены восстанавливается исходное скрытое состояние приложения, в том числе при выключенной свёрнутой панели.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.15/Dictation-3.2.15-AppleSilicon.zip" length="44530744" type="application/octet-stream" sparkle:edSignature="C854dXJYVIHg792eawEL7EMXqyc50LkFjnGIENTknfavxyDNbzc8OuDi6037VYzlSN5Sn3dlKJdWg242tElQAQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.14</title>
+            <pubDate>Fri, 27 Nov 2026 13:34:13 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.14</sparkle:version>
+            <sparkle:shortVersionString>3.2.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Микрофон по запросу и подготовка Bluetooth
+
+- Основная панель больше не включает микрофон в ожидании записи. Проверить звук можно отдельной кнопкой в настройках.
+- Для Bluetooth добавлена секунда подготовки после первого аудиопакета: звук уже сохраняется, а дорожка готовности появляется позже. Встроенный и USB-микрофоны работают без дополнительного ожидания.
+- Обновление списка микрофонов при смене устройств больше не отклоняет запуск по Fn, сочетанию клавиш или кнопке панели.
+- Если выбранный микрофон отключён, при старте используется доступный системный вход; выбор синхронизируется с настройками.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.14/Dictation-3.2.14-AppleSilicon.zip" length="44523186" type="application/octet-stream" sparkle:edSignature="soI/afC7llYHEFdwOpnwmToGhxDHhPQ78w73rjXPmrikX1e8ZOobAr+VepZoY8/i3eiAMur7StfKxfITX+SMDA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.13</title>
+            <pubDate>Fri, 27 Nov 2026 12:31:44 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.13</sparkle:version>
+            <sparkle:shortVersionString>3.2.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Первые слова и готовность записи
+
+- Исправлена потеря начала речи при задержке первых аудиопакетов. Микшер не подменяет ещё не полученный звук микрофона тишиной и сохраняет первые короткие пакеты целиком.
+- Перед переходом от подключения к записи обрабатывается первая доставка аудио через цепочку WAV, черновика и индикатора. Готовность больше не определяется одним завершением запуска нативного микрофона.
+- Индикатор сразу реагирует на начало голоса после тишины и сохраняет короткие пики между обычными обновлениями. Частота фонового таймера и сами звуковые данные не меняются.
+- Мелкие соседние пакеты объединяются в ограниченные блоки, чтобы задержка микрофона не вытесняла пакеты системного звука. Сохранены отмена подключения, выключение источников и финализация записи.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.13/Dictation-3.2.13-AppleSilicon.zip" length="44521157" type="application/octet-stream" sparkle:edSignature="JjQj4thhvb18siQXFnQ4OcLQM2IyZTEoI07Kn7pJRwsLsjgHUPBNEkHvup4JR0ZX9QE32WYjR5LaXISdO/znAw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.12</title>
+            <pubDate>Fri, 27 Nov 2026 10:02:58 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.12</sparkle:version>
+            <sparkle:shortVersionString>3.2.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Индикатор записи во всех панелях
+
+- Красная точка рядом с таймером теперь есть и в свёрнутой, и в суперминималистичной панели, включая раскрытые дополнительные кнопки. Во время записи она мягко пульсирует с полным циклом около двух секунд.
+- В примерах настроек и первого запуска точка неподвижна. Во время подключения и обработки она серая; при системном уменьшении движения пульсация отключается. Размеры панелей и расположение корзины со стрелкой сохранены.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.12/Dictation-3.2.12-AppleSilicon.zip" length="44518406" type="application/octet-stream" sparkle:edSignature="bdJ5Qp16onQJ17TUl34H8O9DC4EfIypgBBG38nnBDy7pO0PQGk6yXxKX4z45anvVyqSR0Ng6TA3cjGGtxaEWBw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.11</title>
+            <pubDate>Fri, 27 Nov 2026 06:23:43 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.11</sparkle:version>
+            <sparkle:shortVersionString>3.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Видимая запись и быстрая отмена
+
+- В обычной и минималистичной основных панелях постоянно видно время записи. Счётчик начинается после подключения микрофона; в ожидании и после завершения показано 00:00.
+- Рядом со временем во время записи мягко пульсирует небольшая красная точка: один цикл примерно за две секунды. При включённом системном уменьшении движения точка остаётся неподвижной.
+- Таймер занимает постоянное место и не сдвигает кнопки при начале или завершении записи. Статичные примеры в настройках и первом запуске также показывают новое расположение.
+- В суперминималистичной панели корзина доступна сразу, перед крайней правой стрелкой. При раскрытии она сдвигается вместе с панелью, сохраняя одно место: в дополнительных кнопках и черновике второй корзины нет.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.11/Dictation-3.2.11-AppleSilicon.zip" length="44518037" type="application/octet-stream" sparkle:edSignature="YVsSeniNfrHJNG8o11R2xtFuHyZoNWNp297iWXPliyyaz0aI5AxHGnn1vsD3KycWEyevCYNdbemlMbmf42zRDg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.10</title>
+            <pubDate>Fri, 27 Nov 2026 05:41:17 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.10</sparkle:version>
+            <sparkle:shortVersionString>3.2.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Наглядные примеры первого запуска
+
+- Примеры сочетания, удержания, живого черновика, бережной очистки и звука компьютера теперь автоматически проигрываются один раз при появлении на экране. Повтор доступен по кнопке.
+- Каждый пример ограничен шестью секундами. Прокрутка за пределы видимости, скрытие окна, уход со страницы или закрытие мастера останавливают воспроизведение. После завершения оно не зацикливается; при обычной работе приложения эти примеры не запускаются.
+- Показаны нажатия и отпускание клавиш, REC и таймер, появление черновика, удаление слов-паразитов и включение/выключение колонки для речи собеседника. Дорожка примера использует синтетические значения; микрофон и модели не запускаются.
+- При включении удержания поясняется, что следующий шаг «Доступ» проверит и запросит недостающие разрешения. Сохраняется последовательность запросов и перезапуск для применения нового доступа.
+- Настройка истории теперь объясняет: один день означает 24 часа с момента записи. Проверки выполняются раз в час, когда приложение свободно, и при следующем запуске. Смена календарной даты сама по себе не делает запись просроченной.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.10/Dictation-3.2.10-AppleSilicon.zip" length="44512159" type="application/octet-stream" sparkle:edSignature="+QsNAnMnXKrYXLcj/7BbWPXpiHS3uDWXOQXgOKPW9cvRuppuPaKXp8w+S6D/Q+U/58GcfCvmE4UIlAPmhZx+Bg=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.9</title>
+            <pubDate>Fri, 27 Nov 2026 05:02:36 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.9</sparkle:version>
+            <sparkle:shortVersionString>3.2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Новый первый запуск и готовность микрофона
+
+- В первом запуске появился отдельный шаг выбора управления: сочетание Option + Пробел включено, а удержание одной клавиши для новой установки выключено. Можно включить оба способа. Сохранённый выбор существующих пользователей сохраняется; разрешения запрашиваются после этого шага по очереди.
+- Во время загрузки модели прогресс, объём и отмена закреплены сверху. Ниже можно познакомиться с черновиком, бережной очисткой, панелями, темой, цветами, размером, непрозрачностью и автоочисткой истории, сразу выбрав нужные возможности. Примеры записи запускаются по кнопке и не используют микрофон.
+- В примере созвона можно отдельно запросить доступ macOS к звуку компьютера. Проверка не сохраняет аудио, не включает источник для следующей диктовки и отменяется при уходе со страницы. Вставка в поле, Command + V и история показаны отдельными карточками.
+- Финальный шаг показывает настоящую кнопку «−», объясняет скрытие панели и запуск записи клавишами. Подсказка рядом с основной панелью привязана к положению самой кнопки.
+- При подключении микрофона и подготовке модели вместо звуковой дорожки показывается индикатор ожидания — в основной, свёрнутой и суперминималистичной панелях, а также в пробной диктовке. Говорите после появления дорожки. Выгрузка модели управляет её памятью и не удерживает скрытый микрофон постоянно включённым.
+- Исправлена потеря первых уже поступивших аудиоданных, пока источник завершал подключение: приёмник записи теперь готов до ожидания первого пакета. Время включения самого устройства зависит от macOS и микрофона.
+- Успешная повторная проверка звука компьютера убирает прежнюю ошибку подключения, сохраняя посторонние ошибки. Индикатор различает свежие аудиоданные с тишиной и остановившееся поступление данных.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.9/Dictation-3.2.9-AppleSilicon.zip" length="44495391" type="application/octet-stream" sparkle:edSignature="1zeSDX1bmaosXBT2AIuZnK7pjOvyi/JIsyxink9yRgd9PVbf/zTiQnFrX5gGezugQ9ooBGB0opdEbAJ5yeLzDw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.8</title>
+            <pubDate>Thu, 26 Nov 2026 16:39:42 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.8</sparkle:version>
+            <sparkle:shortVersionString>3.2.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Запрос доступа при включении звука компьютера
+
+- Включение звука компьютера теперь сразу проверяет реальное подключение к системному аудио. Если доступ ещё не выдавался, macOS может показать запрос уже при нажатии тумблера. На основной панели проверка короткая, без сохранения аудио; в открытом разделе «Звук» сразу запускается индикатор уровня.
+- При отказе доступа или сбое подключения источник выключается и показывает причину. Из сообщения можно открыть разрешения macOS. Отмена проверки не позволяет позднему ответу снова включить источник.
+- Проверка различает отсутствие аудиоданных от macOS и поступающий поток с тишиной. Собственное воспроизведение Диктовки по-прежнему исключено из захвата; проверять уровень нужно на видео или речи в другом приложении.
+- Запись не запускается посередине проверки доступа; включение системного звука во время уже идущей записи сохраняет прежний независимый путь источника.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.8/Dictation-3.2.8-AppleSilicon.zip" length="44392026" type="application/octet-stream" sparkle:edSignature="+OwfU2zR5jGyGd2kkg3+zbjkrwJomvbj8hCKJg3Etb+iJT55Cqhw5uI7h2RCwtRl3OyAQHdWhrExr4ftyn6aBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.7</title>
+            <pubDate>Thu, 26 Nov 2026 15:04:27 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.7</sparkle:version>
+            <sparkle:shortVersionString>3.2.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Кнопки черновика и разовое меню компактной панели
+
+- По умолчанию черновик появляется над обычной панелью: стоп и удаление остаются внизу. В верхнем окне сохраняются текст, пометка черновика и статус.
+- В настройках «Текст во время записи» добавлен переключатель «Перенести кнопки завершения и удаления наверх». Он возвращает большую кнопку «Завершить» и корзину над текстом, убирая их с нижней панели.
+- Выбор расположения сохраняется, участвует в сохранении и отмене настроек и сразу отражается в статичном примере. В обоих режимах сохранена высота текстовой области; уведомления источников не дублируются на нижней панели.
+- В суперминималистичной панели появилась узкая стрелка справа. Она раскрывает «Т», закрепление, стоп и корзину для текущей записи. Разовое включение текста не меняет настройки; после завершения и при следующем запуске меню снова свёрнуто.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.7/Dictation-3.2.7-AppleSilicon.zip" length="44385821" type="application/octet-stream" sparkle:edSignature="Z+lGDRxnLl+c85NMrxGKjWqXltVd7sncRo71QJ/IVqPSkwwHUnY0dGLOI1QheZiblsLuGXjTtxVyR5YSvSBZBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.6</title>
+            <pubDate>Wed, 25 Nov 2026 16:34:54 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.6</sparkle:version>
+            <sparkle:shortVersionString>3.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Подключение микрофона, понятные ошибки и фоновая история
+
+- В окне текста во время записи постоянно показано: «Черновик · итоговый текст может отличаться». Подсказка объясняет повторное распознавание полной аудиозаписи после завершения. Пометка видна и в статичном примере настроек.
+- Сохранены размер текстовой области, спокойный статус «Слушаю — продолжайте говорить» и привычная кнопка «Завершить». Окно немного выше, чтобы новая подпись ничего не перекрывала.
+- Явный выбор микрофона из панели или окна ошибки включает выбранный вход и повторно подключает его, даже если выбран тот же пункт. Выбор и включение сохраняются вместе и не отменяются закрытием настроек без сохранения.
+- Обновление сведений об устройствах сохраняет работающий или подключающийся вход до получения нового снимка. Неизменившиеся автоматические уведомления не запускают бесконечные повторные подключения после отказа; ручное восстановление остаётся доступным.
+- Ошибка «Микрофон недоступен для записи» больше не принимается за отсутствие разрешения и не исчезает после выдачи доступа. Название устройства в кавычках не меняет категорию ошибки.
+- Список истории, превью, статистика и подсчёт записей читаются в фоне. Неизменённые превью и статистика кешируются; отменённый результат не возвращает удалённые строки и не подменяет содержимое другой папки. В настройках виден статус чтения истории.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.6/Dictation-3.2.6-AppleSilicon.zip" length="44380571" type="application/octet-stream" sparkle:edSignature="zkZo16XkOdbbDbb5OwS4JB0/kWbvKJH6qmhlFb+CMm2CHSFSNHq3FGBAB8Ga6JvjwVG7icK47CwVOPC9mnGpBw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.5</title>
+            <pubDate>Wed, 25 Nov 2026 15:43:24 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.5</sparkle:version>
+            <sparkle:shortVersionString>3.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Понятные ошибки, системный микрофон и суперминималистичная запись
+
+- Ошибки показываются в верхнем блоке на всех страницах настроек. Нажатие на ошибку основной панели открывает объяснение и подходящее действие прямо рядом с панелью; микрофон можно выбрать здесь, без сохранения настроек.
+- Автоматический микрофон следует устройству входа macOS, включая Bluetooth. При отключении ручного выбора используется системный вход; выбор из панели и автоматический переход сохраняются сразу и не откатываются старым окном настроек.
+- Выбор микрофона перенесён непосредственно к значку микрофона. Курсор доступных кнопок дополнительно восстанавливается после обработки события окном, включая неактивные панели и нативное меню.
+- Каждый раздел настроек открывается с начала страницы; правки в других разделах сохраняются в текущем сеансе редактирования.
+- В настройках свёрнутой панели появился выключенный по умолчанию суперминималистичный режим: микрофон, звук компьютера, таймер и уровень звука. Он используется при запуске клавишами; текст, Т, закрепление, стоп и корзина скрыты. Настройка черновика для обычного режима сохраняется; невидимое промежуточное распознавание не запускается.
+- Запуск и остановка сочетанием и удержанием сохраняют прежнюю логику. В меню приложения есть запасная команда «Завершить диктовку».
+- Исправлена передача режима повторного распознавания следующей записи после ошибки сохранения. Текст остаётся в редакторе, а следующая обычная диктовка снова проходит нормальный путь копирования и вставки.
+- Автоматически найденные внешние файлы моделей проходят асинхронную проверку SHA-256. Исходные веса не копируются и не изменяются; одинаковый размер больше не считается подтверждением модели. Восстановлен штатный запуск тестов аудиомикшера.
+- При аварийном завершении распознавания в ошибке указывается код выхода или сигнал без записи пользовательского текста в диагностический лог.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.5/Dictation-3.2.5-AppleSilicon.zip" length="44365494" type="application/octet-stream" sparkle:edSignature="TNxD3linyKC+zvEB/gzTacoVTjPrD4yPWSJyOlYI/RMcl0WiiYDo0UCRcqvRWaXVlMhieGhZGvVTWDLeLfOKDw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.4</title>
+            <pubDate>Wed, 25 Nov 2026 14:14:49 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.4</sparkle:version>
+            <sparkle:shortVersionString>3.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Понятные разрешения, настройка звука и акценты в тексте
+
+- При запуске Диктовка проверяет необходимые разрешения и предлагает выдать их по очереди: микрофон, Универсальный доступ, затем удержание клавиши. Следующий запрос появляется только после выдачи предыдущего доступа; действие «Позже» приостанавливает подсказки, а текущая работа не прерывается.
+- В обязательных настройках добавлен отступ над микрофоном. Блок по-прежнему сворачивается только по заголовку, а разрешение звука компьютера настраивается отдельно.
+- Вместо раздела «Проверка» появилась вкладка «Звук»: выбор микрофона, общий переключатель звука компьютера, явная проверка сигнала и пробная диктовка собраны вместе. Проверка сигнала не создаёт аудиофайлы и не запускает распознавание; пробная диктовка использует выбранные источники.
+- Проверка звука компьютера объясняет, где выдать разрешение macOS. При первом запуске используется только микрофон; компьютерный звук остаётся отдельной экспериментальной возможностью для macOS 14.2 и новее и выключен при запуске приложения.
+- Выключенный микрофон выделен красным и сопровождается постоянным напоминанием. Включённый звук компьютера выделен зелёным с напоминанием о записи этого источника. Кнопки обычной и компактной панелей получили заметный указатель при наведении.
+- В продвинутом оформлении появился экспериментальный пункт «Слова ЗАГЛАВНЫМИ» с настраиваемым списком и примером. По умолчанию он выключен; начальные слова — «важно», «срочно», «внимание». Правило выделяет только целые совпадающие слова и сохраняет части других слов, ссылки и адреса.
+- Оформление применяется к окончательному тексту локально, без дополнительной модели, одинаково для всех семи моделей. Сохранённые настройки пользователя и исходный текст истории сохраняются.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.4/Dictation-3.2.4-AppleSilicon.zip" length="44333304" type="application/octet-stream" sparkle:edSignature="PJZRzZ+kVYcZxbm5MfhG4uID5OlRYaHakCd5s4EnR/ne/0jhZK9Fs2daV4OMOvEKE4QIP90hCTXunVwFV89TDw=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.3</title>
+            <pubDate>Wed, 25 Nov 2026 13:11:12 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.3</sparkle:version>
+            <sparkle:shortVersionString>3.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Управление звуком и черновиком во время записи
+
+- Блок обязательных разрешений сворачивается только по верхнему заголовку. Клики по пустому месту, содержимому и кнопкам разрешений больше не скрывают блок.
+- Исправлен размер окна настроек и размещение предпросмотра живого текста: включение черновика больше не растягивает окно и не прячет остальные настройки.
+- В компактной панели записи микрофон стал кнопкой отключения и включения его звука. Рядом добавлен отдельный переключатель звука компьютера, а у булавки — кнопка «Т», которая показывает и скрывает черновик во время той же записи.
+- Добавлен экспериментальный захват системного звука через Core Audio на macOS 14.2 и новее. Он выключен при каждом запуске приложения и включается явно; macOS может запросить отдельное разрешение при первом запуске выбранного источника.
+- Микрофон и звук компьютера можно добавлять в запись независимо. Источники сводятся в один WAV и обрабатываются выбранной локальной моделью, без загрузки дополнительной модели. Переключения сохраняют таймер, закрепление и цель вставки.
+- При совместном включении показывается напоминание говорить по очереди и использовать наушники для звонка. Подавление акустического эха в эту версию не добавлено.
+- Ошибки включения источника, отмена во время запроса доступа и запоздавшие ответы защищены поколением записи. Повторное включение микрофона после ошибки создаёт новый источник; сбой источника во время записи не отключает работающий второй.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.3/Dictation-3.2.3-AppleSilicon.zip" length="44264510" type="application/octet-stream" sparkle:edSignature="/Jpx5HvxxAYV3K7OWYocJTdICmVm+nfekcDHGk0W024nsJUDEclFb8p+8uJ8BM0d/GlL2Oavp0flqesqYfB+CQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.2</title>
+            <pubDate>Wed, 25 Nov 2026 01:58:38 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.2</sparkle:version>
+            <sparkle:shortVersionString>3.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Черновик при записи с панели и восстановление клавиш
+
+- Одна настройка живого черновика теперь действует и при записи кнопкой основной панели, и при запуске горячими клавишами. После завершения возвращается прежняя видимость панели.
+- Удержание выбранной клавиши автоматически переподключается после потери перехвата. Число попыток ограничено; при неудаче показываются причина и кнопка восстановления без смены сохранённой клавиши.
+- Настройки можно закрыть во время записи. Без правок окно закрывается сразу; несохранённые правки остаются до повторного открытия и сохранения или отмены после завершения текущей работы.
+- Из окна черновика убрана шестерёнка. Во время записи переход в настройки и сворачивание основной панели недоступны; уже открытые настройки можно закрыть без остановки диктовки.
+- Абзацы и числа цифрами вынесены первыми и включены на новой установке. Сохранённые настройки при обновлении сохраняются. Голосовые команды и списки оставлены ниже как экспериментальные возможности с предупреждением и выключены по умолчанию.
+- Язык, языковые предпочтения, очистка и оформление фиксируются одним снимком при начале диктовки. Изменение языка во время записи или сохранения WAV применяется только к следующей записи; проверены все семь моделей.
+- Примеры панелей и индикаторов в настройках стали статичными. Для живой проверки микрофона осталась отдельная кнопка; настоящий индикатор во время записи продолжает двигаться.
+- Установочный пакет уменьшен: убраны локальные таблицы символов и неиспользуемые Intel-срезы в пакете для Apple Silicon. Движки, библиотеки, лицензии и исходный архив FFmpeg сохранены; проверены подписи и настоящее распознавание всеми тремя потоковыми моделями.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.2/Dictation-3.2.2-AppleSilicon.zip" length="44183273" type="application/octet-stream" sparkle:edSignature="UMs5t9RmxnGc9ZoRTr7s/Nukv+ySltRcv6maRiEby+dlXoZiNaBsq3ERabFGwtJ1X4uPNR8aJYqYJy2PS/UFBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.1</title>
+            <pubDate>Wed, 25 Nov 2026 01:08:16 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.1</sparkle:version>
+            <sparkle:shortVersionString>3.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Закрепление записи и наглядное оформление текста
+
+- В панели черновика появилась шестерёнка настроек, а кнопка завершения теперь называется «Завершить», с иконкой копирования слева. Запись продолжает работать при открытии настроек.
+- Диктовку удержанием можно закрепить значком булавки и отпустить клавишу. Нажатое состояние выделено цветом и внутренней тенью; следующее нажатие клавиши удержания или «Завершить» останавливает запись.
+- Исправлена ошибка «Неверный идентификатор session» при окончательном распознавании и повторном распознавании истории для Nemotron, Zipformer и T-one.
+- В карточках моделей можно удалить скачанные приложением файлы с подтверждением и размером. Используемая модель защищена; сторонние файлы доступны через Finder.
+- В истории отображается конкретная причина недоступности очистки и ход подготовки или удаления. Кнопка обновляется после завершения проверки моделей.
+- В быстром меню показаны только установленные доступные модели, а Parakeet Ultra отмечена как рекомендуемая. Для остальных есть пункт «Загрузить модели…». Строка под живым черновиком больше не меняется на каждом фрагменте речи.
+- К выбору языков добавлено пояснение: один язык передаётся как подсказка, несколько включают автоопределение; снятие English не запрещает английские слова. Для русскоязычных моделей показано отдельное пояснение.
+- Дополнительное оформление разбито на отдельные карточки с тумблерами и примерами: абзацы, голосовые команды пунктуации, списки и числа цифрами. Новые преобразования по умолчанию выключены; работают локально без дополнительной модели.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.1/Dictation-3.2.1-AppleSilicon.zip" length="46759287" type="application/octet-stream" sparkle:edSignature="QXz7doWaguVT9qAPMG5/QxAizWSlhhWA7MqU/wDRmNkUPnvVc7c1fB4kO3nqadQMLeBKfF1MEhqM/KLV+4UaCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.2.0</title>
+            <pubDate>Wed, 25 Nov 2026 00:02:46 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.0</sparkle:version>
+            <sparkle:shortVersionString>3.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Потоковые модели и понятное сохранение настроек
+
+- В общем списке моделей появились Nemotron 3.5 Streaming, Zipformer Small для русского и T-one. Они загружаются отдельно и после загрузки работают локально.
+- Выбранная потоковая модель создаёт живой черновик и окончательно распознаёт всю запись после остановки. Parakeet и Whisper остаются доступны; текущая модель при обновлении сохраняется.
+- Потоковый черновик получает новые фрагменты звука последовательно. Передача аудио не блокирует интерфейс; очередь ограничена одним ожидающим фрагментом.
+- Кнопка «Сохранить» активна только после изменения настроек. Правки сохраняются при переходе между вкладками; при закрытии можно сохранить их, закрыть без сохранения или вернуться к настройкам.
+- Nemotron использует Metal и требует macOS 13.3 или новее; Zipformer и T-one работают на CPU. Все три модели в этом выпуске доступны на Mac с Apple Silicon.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.0/Dictation-3.2.0-AppleSilicon.zip" length="46667786" type="application/octet-stream" sparkle:edSignature="+kfO7+/SDjHhHyronNrdjc8giBy3QytEWXDg0bhnNnS3nkBmry2Dmj/oTwnNFbFa9SZ28Ew1uJtoSwC/0QaGCw=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.16</title>
+            <pubDate>Tue, 24 Nov 2026 23:06:05 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.16</sparkle:version>
+            <sparkle:shortVersionString>3.1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Перезапуск и более частый черновик
+
+- Перезапуск останавливает служебную работу приложения и ожидает её завершения перед закрытием. Новая копия запускается после выхода предыдущей и возвращает открытый раздел настроек или шаг разрешений.
+- Если перезапуск не удалось подготовить, приложение показывает ошибку и позволяет повторить попытку. Во время активной диктовки, распознавания, редактирования истории и незавершённых операций с файлами перезапуск недоступен.
+- Для живого черновика используются более короткие фрагменты примерно по 4 секунды и сокращено дополнительное ожидание между частичными ответами. При отставании доступны окна до 12 секунд; запросы выполняются по одному той же загруженной моделью.
+- Черновик показывает статус распознавания с прошедшим временем, ожидания речи или повторной попытки. Более частые запросы могут увеличить нагрузку; скорость зависит от модели и Mac. Это распознавание фрагментов, а не потоковая выдача каждого слова.
+- После остановки вся запись по-прежнему распознаётся целиком. Только окончательный текст сохраняется в историю, копируется и вставляется; дополнительная модель, LLM и загрузка новых весов не нужны.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.16/Dictation-3.1.16-AppleSilicon.zip" length="31190719" type="application/octet-stream" sparkle:edSignature="Rx+GsEkQZmKcu3JN4gl1mehpWa8CWPQkkw9E8OfOGTAGakThQDOCMfZ+BLm2dbVLD1B6x9ZhVh3chjtjjIIPDQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.15</title>
+            <pubDate>Tue, 24 Nov 2026 22:26:17 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.15</sparkle:version>
+            <sparkle:shortVersionString>3.1.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Таймер записи и восстановление черновика
+
+- В свёрнутой панели появился счётчик длительности записи между микрофоном и индикатором голоса. Он виден с живым черновиком и без него; при расшифровке показывает длительность завершённой записи.
+- Живой черновик больше не отключается окончательно из-за накопившейся задержки коротких фрагментов. После задержки или временной ошибки он пробует продолжить, сохраняя уже показанный текст.
+- Если старый фрагмент уже вышел из ограниченного аудиобуфера черновика, пропуск обозначается явно, а предварительное распознавание продолжается с доступного звука. Полнота черновика зависит от скорости модели и Mac.
+- После остановки по-прежнему распознаётся вся сохранённая запись. Только окончательный результат попадает в историю, буфер обмена и выбранное поле; промежуточный текст не отправляется в другие приложения.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.15/Dictation-3.1.15-AppleSilicon.zip" length="31167706" type="application/octet-stream" sparkle:edSignature="cYS96hfC7kwjOK9nicfBKYLSjqudu0nwXlei+4H61HIgpUZNvw5bRlODMWEmVAh1x8sdsuiYYFUmoNpxNcrVCw=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.14</title>
+            <pubDate>Tue, 24 Nov 2026 21:51:41 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.14</sparkle:version>
+            <sparkle:shortVersionString>3.1.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Очистка и хранение истории
+
+- В истории появилась кнопка «Очистить всю историю» с подтверждением. Она удаляет файлы диктовок приложения текущего формата вместе с аудио, исходным и итоговым текстом и статистикой.
+- Автоматическая очистка выключена по умолчанию. После включения можно выбрать срок хранения от 1 до 30 дней; старые записи удаляются во время работы приложения или при следующем запуске.
+- Срок считается от создания записи: редактирование текста и повторное распознавание не продлевают хранение. Во время диктовки, распознавания, вставки, работы с моделью или редактором очистка откладывается.
+- Очистка затрагивает только узнаваемые файлы диктовок в выбранной папке истории. Посторонние файлы, вложенные папки, символические ссылки и модели сохраняются; если часть файлов удалить не удалось, приложение сообщает об ошибках.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.14/Dictation-3.1.14-AppleSilicon.zip" length="31161210" type="application/octet-stream" sparkle:edSignature="eaAWhc+D7d8WH6wukk0kGwRRLv/OJhTMWBweZyWeLtXNVxIO0dRrfm7ZrFtAokQX41PB34dhzJgRn9PF2fWgCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.13</title>
+            <pubDate>Tue, 24 Nov 2026 21:24:25 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.13</sparkle:version>
+            <sparkle:shortVersionString>3.1.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Доступ и возвращение в настройки
+
+- В обязательных настройках и первом запуске доступ расположен и запрашивается в порядке: микрофон, универсальный доступ, удержание клавиши. Уже доступные возможности macOS не запрашиваются повторно.
+- После запроса доступа для удержания автоматически появляется окно перезапуска, чтобы применить разрешение macOS; искать отдельную кнопку больше не нужно.
+- После перезапуска приложение возвращается на открытый раздел настроек, а при первичной настройке — на шаг разрешений. Настройки, история и завершённый первый запуск сохраняются; активную диктовку и работу с моделью сначала нужно завершить.
+- Кнопка выбора микрофона сохраняет фиксированную геометрию; состояния наведения и фокуса выделяются внутри кнопки, без большой рамки вокруг соседних элементов.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.13/Dictation-3.1.13-AppleSilicon.zip" length="31095221" type="application/octet-stream" sparkle:edSignature="M1n6DFKMh53WGokdtj5xnOv+RmDtMWoxBvoSVgnO2vOE1Ftei7bGcQfjiouTv1M3axxeL3GmZvAdtw4w+ICTBA=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.12</title>
+            <pubDate>Tue, 24 Nov 2026 20:54:53 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.12</sparkle:version>
+            <sparkle:shortVersionString>3.1.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Живой черновик и применение доступа
+
+- Во «Внешнем виде» появился необязательный живой черновик с демонстрацией. Он выключен по умолчанию; после включения предварительный текст появляется над свёрнутой панелью во время записи и уточняется по мере речи.
+- В окне черновика видны около шести строк и начало следующей; длинный текст можно прокрутить. Кнопки сверху завершают запись для вставки или удаляют текущую диктовку. Черновик следует за положением панели записи.
+- Предварительный текст распознаётся текущей локальной моделью GGUF, без дополнительной модели или облачного сервиса. Частота адаптируется к скорости обработки; на паузах повторное распознавание приостанавливается. При перегрузке или ошибке черновика обычная запись продолжается.
+- После остановки вся запись распознаётся целиком: только этот окончательный результат сохраняется в историю, копируется и вставляется. Промежуточный текст не отправляется в другие приложения; Enter не нажимается.
+- Если доступ для удержания уже включён в macOS, но ещё не применился, настройки и первый запуск предлагают перезапустить Диктовку с подтверждением. Во время диктовки, распознавания, вставки или работы с моделью перезапуск заблокирован.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.12/Dictation-3.1.12-AppleSilicon.zip" length="31086604" type="application/octet-stream" sparkle:edSignature="feZANNxvwNZxqYEg7QPCsa1NnB7st0eyOBhBx7fA2/W/1idhKcTs+psPHlF/Q9HXgz3a+NeJmo1fxGHkC6a1CQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.11</title>
+            <pubDate>Tue, 24 Nov 2026 16:32:08 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.11</sparkle:version>
+            <sparkle:shortVersionString>3.1.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Два способа начать диктовку
+
+- Сочетание для старта и повторного нажатия для остановки доступно одновременно с удержанием Fn/🌐. Сохранённое пользователем сочетание остаётся в силе; на новой установке используется Option+Пробел.
+- В общих настройках управление сочетанием и удержанием расположено отдельными блоками друг под другом. Удержание можно выключить независимо; его клавиша по умолчанию — Fn/🌐, также доступны правая Option, Control и Command.
+- Доступ для удержания виден в обязательных настройках и первом запуске. Если он нужен и ещё не выдан, приложение однократно предлагает разрешить его при старте. Статусы отражают фактически доступные возможности macOS; повторного автоматического запроса при каждом запуске нет.
+- Оба способа работают, пока Диктовка запущена; панель можно скрыть. Текст по-прежнему вставляется в текущее подтверждённое поле, Enter не отправляется.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.11/Dictation-3.1.11-AppleSilicon.zip" length="30987500" type="application/octet-stream" sparkle:edSignature="M0MmO67g/+21Kif5248hBc97Jg/UcGK4yydlqsPkOuU/TCstfkCyEQLHNyXEZYq17Mm8B3if2BA7Uw+XGmBQAA=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.10</title>
+            <pubDate>Tue, 24 Nov 2026 15:10:13 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.10</sparkle:version>
+            <sparkle:shortVersionString>3.1.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Удержание клавиши и текущее поле
+
+- В общих настройках можно выбрать режим удержания: нажмите Fn/🌐 и говорите, отпустите для расшифровки и вставки. Доступны также правая Option, Control и Command. Прежний режим с нажатием для старта и повторным нажатием для остановки остаётся по умолчанию.
+- Поле для вставки теперь выбирается, когда расшифровка готова: его можно сменить во время записи или ожидания результата. Приложение повторно подтверждает текущее редактируемое поле; нажатия клавиш сами по себе не отменяют автовставку.
+- Добавлены понятные кнопки «Использовать по умолчанию: ⌥ Option + Пробел» и «Восстановить работу клавиш». Восстановление не меняет выбранные настройки. Разрешение macOS для режима удержания запрашивается только по кнопке.
+- На новой установке используется Option+Пробел. Выбранное пользователем сочетание сохраняется при обновлениях, в том числе при старой миграции настроек.
+- Горячие клавиши работают при запущенной Диктовке; панель можно скрыть. Поля паролей не используются для автовставки, Enter не отправляется. При невозможности подтвердить поле результат остаётся доступным для ручной вставки или в истории.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.10/Dictation-3.1.10-AppleSilicon.zip" length="30977795" type="application/octet-stream" sparkle:edSignature="f0B53dR5Xoyq9GikZjgRvMcP7NqtwQ7Ht3zF5D9OY2jjdRzU7b9nFJf8nYNATmyIyBTmXwSNGp33rJhci8oNDg=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.9</title>
+            <pubDate>Tue, 24 Nov 2026 14:22:50 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.9</sparkle:version>
+            <sparkle:shortVersionString>3.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Поле вставки и управление горячими клавишами
+
+- Поле для текста можно выбрать уже после начала диктовки. При ручной остановке приложение фиксирует выбранные к этому моменту приложение и поле.
+- Перед автовставкой поле проверяется повторно. Если после остановки вы меняете поле, окно или продолжаете ввод, автоматическая вставка отменяется. Результат доступен для ручной вставки или в истории; Enter не отправляется.
+- Автоматическая остановка при сбое микрофона не выбирает другое приложение для вставки текста.
+- В настройках горячих клавиш показывается фактическое состояние подключения. При ошибке доступен код macOS и переподключение без смены сохранённого сочетания. Для работы горячих клавиш Диктовка должна быть запущена.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.9/Dictation-3.1.9-AppleSilicon.zip" length="30930087" type="application/octet-stream" sparkle:edSignature="uo3dSifMqQ6W1B9Zf992AasvpgnuEsqz93GGDZNCim/t3z8F8ZT1AoqDvqa2nmbb4nUmfY/ixduWQc+h2C96Dg=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.8</title>
+            <pubDate>Tue, 24 Nov 2026 13:44:18 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.8</sparkle:version>
+            <sparkle:shortVersionString>3.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Индикаторы на выбор и абзацы
+
+- Во «Внешнем виде» появились пять вариантов индикатора: горка, волна, столбики, график и бегущая дорожка. Для каждого есть анимированный образец, а выбранный вариант можно проверить с микрофоном без сохранения аудио. По умолчанию выбрана горка с неподвижными краями.
+- В разделе «Модель → Продвинутые настройки» можно включить локальное разбиение длинного текста на абзацы и выбрать их длину. Дополнительная модель и интернет не нужны; исходная расшифровка сохраняется в истории.
+- Подсказки показывают ваше сочетание клавиш и объясняют: нажмите и отпустите для начала записи, нажмите ещё раз для остановки. Удерживать одну Command не нужно.
+- Пробная диктовка в открытом разделе «Проверка» работает и по горячим клавишам; результат остаётся в пробном поле.
+- Автопроверка обновлений показывает последнюю успешную проверку, результат и следующий срок. Если проверка застала диктовку, она повторится после её окончания. Скачивание и установка требуют подтверждения.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.8/Dictation-3.1.8-AppleSilicon.zip" length="30916353" type="application/octet-stream" sparkle:edSignature="BU6kwF3dbPzKEbF+onxnlb6txSOV8S5EB1ePHxMlSls+Hdd7Muz3KEAbrdtgUJEnQBzTU27YDoks1mGYh2goBQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.7</title>
+            <pubDate>Tue, 24 Nov 2026 03:51:17 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.7</sparkle:version>
+            <sparkle:shortVersionString>3.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Живой микрофон и заметная панель
+
+- Основная панель стала компактнее: убран лишний промежуток между моделью и кнопкой записи.
+- Индикатор микрофона теперь виден постоянно и показывает живой звук на открытой панели без сохранения аудио. Скрытие панели или выключение микрофона останавливает прослушивание.
+- У основной панели появились постоянная тонкая обводка и более заметная тень, чтобы она не сливалась со светлыми окнами.
+- Дополнен русский перевод кнопок и сообщений обновления, включая завершение установки и ошибки.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.7/Dictation-3.1.7-AppleSilicon.zip" length="30803244" type="application/octet-stream" sparkle:edSignature="nUQrx/HaAqCh8MVzD+ax1+BQf6dY8YpquA7dcMHM9W0uPdn9hlfKDFDWpMrDQLQrWAG8ndbBD5vfoIhoG0/uDQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.6</title>
+            <pubDate>Tue, 24 Nov 2026 03:20:05 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.6</sparkle:version>
+            <sparkle:shortVersionString>3.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Новая панель и подготовка автовставки
+
+- Основная панель получила светлую поверхность, мягкую тень и отдельные удобные кнопки с реакцией на наведение и нажатие.
+- Улучшена подготовка доступа к полю ввода в приложениях со встроенными веб-интерфейсами. При этом автовставка по-прежнему проверяет исходное приложение и поле.
+- Тихая речь заметнее на индикаторе голоса: чувствительность отображения увеличена без изменения громкости самой записи.
+- Штатные окна проверки, загрузки и установки обновлений используют русскую локализацию.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.6/Dictation-3.1.6-AppleSilicon.zip" length="30777325" type="application/octet-stream" sparkle:edSignature="ko868SlPPGfI2fd/Jel/CQpI7IAS4rClZ2LMcpjaP12CdOV9+NZusXw3KJExGsmgVmIAo0T73Ay/IZFcTOqSCQ=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.5</title>
+            <pubDate>Tue, 24 Nov 2026 02:42:04 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.1.5</sparkle:version>
+            <sparkle:shortVersionString>3.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Стабильная панель и вставка текста
+
+- Положение панели сохраняется по фактическому перемещению окна, в том числе при маленьком масштабе и смене приложения.
+- Уведомление о результате появляется над последним местом панели записи; у края экрана оно остаётся в видимой области.
+- В настройках внешнего вида у уведомлений появились собственные масштаб, непрозрачность и предпросмотр.
+- Повторную настройку можно закрыть в любой момент: ранее завершённый первый запуск и сохранённые настройки остаются в силе.
+- Приложение дожидается проверки уже скачанных моделей при запуске, прежде чем предлагать настройку заново.
+- Устранена повторная запись буфера во время автовставки. Временный сбой проверки поля повторяется, а при отказе уведомление объясняет причину.
+- Снова включён подписанный канал обновлений GitHub: новую версию можно проверить и установить из приложения.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.5/Dictation-3.1.5-AppleSilicon.zip" length="30746236" type="application/octet-stream" sparkle:edSignature="laP6w3dZY7GOMXgDqHtiviVcGOODU8NnnSiXfc1EgUKyO0Z1u/ZKk0tko3jcglkINldrvOOEbvhQub+9GeQKCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.1</title>
+            <pubDate>Tue, 24 Nov 2026 00:29:23 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases</link>
+            <sparkle:version>3.1.1</sparkle:version>
+            <sparkle:shortVersionString>3.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Понятный выбор микрофона и цвета кнопок
+
+- На фиолетовых, синих и малиновых залитых кнопках используются белые подписи; на светлых заливках — мягкий графитовый текст.
+- Цвета получили понятные названия «Малиново-розовый» и «Нежный розовый». При первом запуске выбран фиолетовый.
+- Выбор микрофона больше не остаётся пустым, если ранее выбранное устройство отключено.
+- Перед пробной записью проверяется доступность микрофона; подсказка рядом с выбором устройства объясняет, что нужно сделать.
+- Ожидание списка микрофонов ограничено по времени: при сбое можно повторить обновление устройств.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.1/Dictation-3.1.1-AppleSilicon.zip" length="30616110" type="application/octet-stream" sparkle:edSignature="AQZpKRvhMIGoZU/jS62NbbtyaU7WseM5885ISlB9qI/TpA1Wz80mPP2BnTvAnkvnZ9JV+JAwq7ZF9pAIdmGNCA=="></enclosure>
+        </item>
+        <item>
+            <title>3.1.0</title>
+            <pubDate>Mon, 23 Nov 2026 23:48:34 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases</link>
+            <sparkle:version>3.1.0</sparkle:version>
+            <sparkle:shortVersionString>3.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"># Обновления и история выпусков
+
+- В настройках появился раздел «Обновления»: проверка новой версии и автоматические проверки.
+- Добавлена история выпусков с датами и описанием изменений.
+- Новые версии можно скачивать и устанавливать прямо из приложения.
+- Улучшена установка приложения из скачанного файла на другой Mac.
+- Сохранённые модели находятся и проверяются без повторного скачивания; готовый файл можно подключить вручную.
+- На шаге пробы можно выбрать микрофон и назначить ⌥Пробел отдельной кнопкой.
+- Яркие зелёная и жёлтая палитры согласованы в светлой и тёмной теме; добавлены малиновый и розовый цвета.
+</description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.1.0/Dictation-3.1.0-AppleSilicon.zip" length="30604147" type="application/octet-stream" sparkle:edSignature="nMkV58Py3ndwVJG+Mz90bwlrnHX+38G/71HpLGoUYeE9tXjEhL0hCTpAZ+Qlq488Ujhnbz6+Ev5LCfMLlWB4Bg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: jTp/IuxQZMFKYD3AqHVgLG89T7rk+SnEA6CVdBHPZqf3aW3iyIjEdPnjCupKovf1WaWR/+fhwgrw2oBPHranCg==
+length: 151161
+-->
