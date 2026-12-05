@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.52</title>
+            <pubDate>Sun, 06 Dec 2026 00:43:00 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.52</sparkle:version>
+            <sparkle:shortVersionString>3.2.52</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Восстановление прерванной диктовки
+
+- При открытии истории Диктовка восстанавливает заголовки незакрытых аудиозаписей с прошлого запуска.
+- В карточке с аудио без текста можно повторить распознавание. Текст появится в той же записи.
+- В очереди синхронизации при наведении подсвечивается вся запись вместе с названием, статусом и кнопками.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.52/Dictation-3.2.52-AppleSilicon.zip" length="55422475" type="application/octet-stream" sparkle:edSignature="tYMcL8Id36Zu3sUVv+BebtqiR440jc18PY/WIccR9F/XMDMJMzPYFHDLLsvoKQ5Skvinu3YZ5UAckYxPeiboCA=="></enclosure>
+        </item>
+        <item>
             <title>3.2.51</title>
             <pubDate>Sat, 05 Dec 2026 18:20:21 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,13 +29,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.51</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Понятные фильтры и компактные очереди
+            <description sparkle:format="markdown"># Понятные фильтры и компактные очереди
 
 - Активные фильтры моделей выделяются зелёным. Кнопка сброса появляется жёлтой, а режим распознавания выбирается в таком же меню, как язык.
 - В транскрибации крупные облачные плашки заменены компактными кнопками. Подтверждённый статус открывает соответствующее облако.
 - В синхронизации копирование, Finder и облака собраны рядом. Время отправки показано под кнопкой каждого диска.
 - Кнопка «Копировать текст» совпадает по высоте с соседними действиями. Этапы транскрибации открываются отдельной кнопкой.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.51/Dictation-3.2.51-AppleSilicon.zip" length="55405183" type="application/octet-stream" sparkle:edSignature="+8/m6s89HRZO2eo6dcNsTmY0z5Sw/3Hiby4TRikO/P++Gi1tlU9BgiXe1LicN6utelzjLSZiDncgbIjooVRYAg=="></enclosure>
         </item>
         <item>
@@ -1165,6 +1181,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sZAAmXqo2wGP0QUQHZvYBUYV3tO/Cmi+hu5EBh51SIK3A3S+Nr+bNur352M2WBduKMcsFSlBr9/X8I7x2iMqDw==
-length: 154890
+edSignature: VYZIh4eiITdZ5e5BQdiJgH2Yqrfa53Tb3tGl2SOA1cchFQhghbihQna2xAslh6Ny31j82XRWoRIc05CAMJJLBQ==
+length: 156406
 -->
