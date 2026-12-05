@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.50</title>
+            <pubDate>Sat, 05 Dec 2026 17:46:53 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.50</sparkle:version>
+            <sparkle:shortVersionString>3.2.50</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Копирование текста в одно нажатие
+
+- В очереди транскрибации и в верхней части окна результата появилась кнопка «Копировать текст». Она копирует всю расшифровку без таймкодов.
+- В очереди синхронизации можно скопировать содержимое TXT или Markdown целиком. В истории и редакторе диктовок кнопка копирования выделена зелёным и получила одинаковую иконку.
+- Диктовка проверяет обновления по подписанному списку на отдельном адресе GitHub. Если соединение прерывается, приложение один раз повторяет проверку по прежнему адресу.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.50/Dictation-3.2.50-AppleSilicon.zip" length="55400441" type="application/octet-stream" sparkle:edSignature="ISKNliVuD0no1URIzzghX0dOc/6/dcJBulsfivyLkPMk+EfEJ6gyhDZfSXFjmVZrUlGAyJ/HeC5pOx2N/FPLAA=="></enclosure>
+        </item>
+        <item>
             <title>3.2.49</title>
             <pubDate>Sat, 05 Dec 2026 17:09:09 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,13 +29,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.49</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Фильтры моделей и компактная транскрибация
+            <description sparkle:format="markdown"># Фильтры моделей и компактная транскрибация
 
 - Три сборки GigaAM Multilingual v2 стоят в начале доступных загрузок. Их движок устанавливается один раз и используется всеми тремя сборками.
 - Каталог моделей можно отфильтровать по языку, режиму, многоязычности и рекомендациям. Поле поиска языка получает фокус при открытии.
 - В очереди транскрибации и окне результата рядом со статусами загрузки появились кнопки Яндекса и Google Drive.
 - Модель, язык и имя файла в блоке «Добавить запись» выровнены. Формат результата и подсказка о таймкодах находятся под настройками.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.49/Dictation-3.2.49-AppleSilicon.zip" length="55376317" type="application/octet-stream" sparkle:edSignature="LFMPfE9kLu4oeujRmpS2O5uA95W2WjxFYA2eRNvlo9pH3rmvl/TS/yx3VgbArg4/XkQavW+dgYOedRR/9mZUCQ=="></enclosure>
         </item>
         <item>
@@ -1132,6 +1148,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jTp/IuxQZMFKYD3AqHVgLG89T7rk+SnEA6CVdBHPZqf3aW3iyIjEdPnjCupKovf1WaWR/+fhwgrw2oBPHranCg==
-length: 151161
+edSignature: IWf4Bi4/V6c06Deh8daTwvg9IdDWt4Cn0S5vP7fwXYFP2mbkfMbNv5zFtUmlVibg1b0gzqK8H7Y2DkLqXcfQAw==
+length: 153003
 -->
