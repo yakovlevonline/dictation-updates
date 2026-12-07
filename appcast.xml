@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.58</title>
+            <pubDate>Mon, 07 Dec 2026 15:22:00 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.58</sparkle:version>
+            <sparkle:shortVersionString>3.2.58</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Компактная панель во время записи
+
+- При нажатии кнопки записи основная панель сворачивается и с черновиком, и без него. После «Стоп» основная панель сразу возвращается, пока готовится итоговый текст.
+- У основной и компактной панелей тень стала мягче и ближе к скруглённому краю.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.58/Dictation-3.2.58-AppleSilicon.zip" length="55451592" type="application/octet-stream" sparkle:edSignature="r3ydtasxmCiVbIVVqtJP52lA40ooHgVRMIFUYgRiCZdOlPksz5wvu5ffR2gyCF8or0GesS3vgal+5kUXUK5RDg=="></enclosure>
+        </item>
+        <item>
             <title>3.2.57</title>
             <pubDate>Mon, 07 Dec 2026 15:06:12 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,11 +28,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.57</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Компактное окно копирования
+            <description sparkle:format="markdown"># Компактное окно копирования
 
 - Окно «Копировать» остаётся небольшим и открывается с отступом от края экрана. Длинный текст можно прокрутить внутри, а кнопка копирует всю диктовку.
 - В общих настройках при выключенном автокопировании можно выбрать обычное или минималистичное оформление окна. Пример в настройках обновляется при переключении.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.57/Dictation-3.2.57-AppleSilicon.zip" length="55453803" type="application/octet-stream" sparkle:edSignature="Yv340c1HbNQ/9oMe+gCrTbS+lFK3uF+rl0mS/PGSFToVkL/x36UZqmRw2RO3nDttYBTpGJLU9m8tnWTNZkZ6AA=="></enclosure>
         </item>
         <item>
@@ -1240,6 +1255,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ltmxVv5FtyLzNtl6jUq1KOthYLkkdawCQxJ02FJX/WDPCAhwXbTNHVrxD2m8CuElV6E//4XD64PC7K9S12D/AQ==
-length: 162264
+edSignature: ob9zMkbc3vyPIBXwP4cKHz6qX5mS8Mtu4PNVMoD2YGMPj9gR+ycBXpXV6BtCEbU4Mwxi5VFMsNO169Ccu0LiAg==
+length: 163666
 -->
