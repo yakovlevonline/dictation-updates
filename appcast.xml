@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.55</title>
+            <pubDate>Mon, 07 Dec 2026 14:32:34 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.55</sparkle:version>
+            <sparkle:shortVersionString>3.2.55</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Автовставка после распознавания
+
+- При старте записи Диктовка обращается к микрофону и системному звуку согласно настройкам. Поле в другом приложении проверяется после распознавания, когда включена автовставка.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.55/Dictation-3.2.55-AppleSilicon.zip" length="55448829" type="application/octet-stream" sparkle:edSignature="/dFlIl15Ue+1rANMNaNpEHqdRY3wnbjKa7bMVIXv+9OdkAtL8fIidm+SRxti52fJ8RMTFKGSLcXzq98K9gd4CQ=="></enclosure>
+        </item>
+        <item>
             <title>3.2.54</title>
             <pubDate>Mon, 07 Dec 2026 14:16:30 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,12 +27,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.54</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Настройка копирования диктовки
+            <description sparkle:format="markdown"># Настройка копирования диктовки
 
 - При первом запуске и в разделе «Общие → Вставка текста» можно включить или выключить автоматическое копирование. Для новых установок оно включено.
 - При выключенном копировании работает обычная вставка в поле под курсором. После неё восстанавливается прежнее содержимое буфера. Если вставить текст не удалось, появляется окно с кнопкой «Копировать».
 - Окно по умолчанию появляется справа внизу. В настройках можно выбрать одну из восьми позиций и открыть закрываемый пример.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.54/Dictation-3.2.54-AppleSilicon.zip" length="55454172" type="application/octet-stream" sparkle:edSignature="RFphoqZtua9oK1iknSteurH4udpwlqVG+q9JiIhanDWfkcZIIs2SaplRiunS4WiV81UA0/lkXL0MGRnKHUzIAQ=="></enclosure>
         </item>
         <item>
@@ -1197,6 +1211,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JAf98C3ZlCcphWmw4kY6Q8/fuhan60B/T1uXCWwazChfeyE8zkkhoKKEnaKgrhWZ7NI2o/nNquNSpy0n4tvvAw==
-length: 158233
+edSignature: UmdIqK5HDjyf6VSn/ZQVNeWdk9kzGkGErt9/OcLC59tce2cDC3Ox09T0f45aszJ2ixQikzWF8YDQ9f7NSnIIDQ==
+length: 159515
 -->
