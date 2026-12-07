@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.57</title>
+            <pubDate>Mon, 07 Dec 2026 15:06:12 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.57</sparkle:version>
+            <sparkle:shortVersionString>3.2.57</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Компактное окно копирования
+
+- Окно «Копировать» остаётся небольшим и открывается с отступом от края экрана. Длинный текст можно прокрутить внутри, а кнопка копирует всю диктовку.
+- В общих настройках при выключенном автокопировании можно выбрать обычное или минималистичное оформление окна. Пример в настройках обновляется при переключении.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.57/Dictation-3.2.57-AppleSilicon.zip" length="55453803" type="application/octet-stream" sparkle:edSignature="Yv340c1HbNQ/9oMe+gCrTbS+lFK3uF+rl0mS/PGSFToVkL/x36UZqmRw2RO3nDttYBTpGJLU9m8tnWTNZkZ6AA=="></enclosure>
+        </item>
+        <item>
             <title>3.2.56</title>
             <pubDate>Mon, 07 Dec 2026 14:41:19 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,10 +28,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.56</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Черновик можно включить во время записи
+            <description sparkle:format="markdown"># Черновик можно включить во время записи
 
 - Кнопка «Черновик» в обычной панели показывает или скрывает текст сразу, даже когда запись уже идёт. Выбор сохраняется для следующих записей.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.56/Dictation-3.2.56-AppleSilicon.zip" length="55448721" type="application/octet-stream" sparkle:edSignature="QZsHpf+hWP17LTVcqWmvQ44BKUK5yAIxl9pQynm999qFiSEz/jLIb8WZUeYfQvw2iBQ3XBTHnxn0liBa1uHQAA=="></enclosure>
         </item>
         <item>
@@ -1225,6 +1240,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KKHkiXOJxh5dIeya2/56BnrDy2HNAra9G/qZlV2op/rCNYj8T+vSbNk+p8kUamVfdQEGzQav6781k+xQgeA4Bg==
-length: 160742
+edSignature: ltmxVv5FtyLzNtl6jUq1KOthYLkkdawCQxJ02FJX/WDPCAhwXbTNHVrxD2m8CuElV6E//4XD64PC7K9S12D/AQ==
+length: 162264
 -->
