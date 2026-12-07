@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.56</title>
+            <pubDate>Mon, 07 Dec 2026 14:41:19 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.56</sparkle:version>
+            <sparkle:shortVersionString>3.2.56</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Черновик можно включить во время записи
+
+- Кнопка «Черновик» в обычной панели показывает или скрывает текст сразу, даже когда запись уже идёт. Выбор сохраняется для следующих записей.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.56/Dictation-3.2.56-AppleSilicon.zip" length="55448721" type="application/octet-stream" sparkle:edSignature="QZsHpf+hWP17LTVcqWmvQ44BKUK5yAIxl9pQynm999qFiSEz/jLIb8WZUeYfQvw2iBQ3XBTHnxn0liBa1uHQAA=="></enclosure>
+        </item>
+        <item>
             <title>3.2.55</title>
             <pubDate>Mon, 07 Dec 2026 14:32:34 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,10 +27,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.55</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Автовставка после распознавания
+            <description sparkle:format="markdown"># Автовставка после распознавания
 
 - При старте записи Диктовка обращается к микрофону и системному звуку согласно настройкам. Поле в другом приложении проверяется после распознавания, когда включена автовставка.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.55/Dictation-3.2.55-AppleSilicon.zip" length="55448829" type="application/octet-stream" sparkle:edSignature="/dFlIl15Ue+1rANMNaNpEHqdRY3wnbjKa7bMVIXv+9OdkAtL8fIidm+SRxti52fJ8RMTFKGSLcXzq98K9gd4CQ=="></enclosure>
         </item>
         <item>
@@ -1211,6 +1225,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UmdIqK5HDjyf6VSn/ZQVNeWdk9kzGkGErt9/OcLC59tce2cDC3Ox09T0f45aszJ2ixQikzWF8YDQ9f7NSnIIDQ==
-length: 159515
+edSignature: KKHkiXOJxh5dIeya2/56BnrDy2HNAra9G/qZlV2op/rCNYj8T+vSbNk+p8kUamVfdQEGzQav6781k+xQgeA4Bg==
+length: 160742
 -->
