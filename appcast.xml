@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.62</title>
+            <pubDate>Tue, 08 Dec 2026 19:55:35 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.62</sparkle:version>
+            <sparkle:shortVersionString>3.2.62</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# О программе и авторе
+
+- В настройках под «Обновлениями» появился раздел «О программе и авторе» с логотипом, номером версии, описанием приложения и рассказом об авторе.
+- Из раздела можно написать автору в Telegram или MAX и открыть страницу поддержки «Диктовки».
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.62/Dictation-3.2.62-AppleSilicon.zip" length="55493372" type="application/octet-stream" sparkle:edSignature="q2g3SgbTQ+q3tLKSKn0D39ANMohxlaCHFndhtyAsfAScnNs39IMYwVt5AoVWAsp8DvaXFeOSC2sakEKG6hHvAQ=="></enclosure>
+        </item>
+        <item>
             <title>3.2.61</title>
             <pubDate>Tue, 08 Dec 2026 17:36:59 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,11 +28,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.61</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Название расшифровки до запуска
+            <description sparkle:format="markdown"># Название расшифровки до запуска
 
 - После выбора файла или ввода ссылки в «Транскрибации» можно задать название. Оно используется для файлов на Mac и при первой отправке в облако.
 - Название можно изменить прямо в очереди, пока запись ждёт обработки или распознаётся.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.61/Dictation-3.2.61-AppleSilicon.zip" length="55475928" type="application/octet-stream" sparkle:edSignature="4gMJLtCWv5TgqPjoIKtTbfIn5ldn38hHYlHiqAlbebC2dPWk1qNJDWV6e11CfXGzfuV7l9/dprzD3j3aJEShBA=="></enclosure>
         </item>
         <item>
@@ -1300,6 +1315,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nRkzY72eFyF/zZEygDvTZW9uO3R23tfyHuSUoAu3aqdWYKsr7Z4Jb7zuAiGU9N4OzMO5zN3CKiAG6AObvYgBDw==
-length: 167987
+edSignature: wKEONN+AMw2uvKqk08xvA+gcGC94CGq2h/VYAQCY0ueoE0R3A6MW0v6yR64EEwuFrBptsUxYfwOlGFNelw+VCw==
+length: 169346
 -->
