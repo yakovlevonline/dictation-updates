@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.59</title>
+            <pubDate>Tue, 08 Dec 2026 16:17:40 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.59</sparkle:version>
+            <sparkle:shortVersionString>3.2.59</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 50 записей в истории по умолчанию
+
+- Правило хранения по количеству по умолчанию оставляет последние 50 диктовок. При обновлении прежний лимит 15 повышается до 50.
+- В разделах «История» и «Продвинутые» можно ввести количество записей числом от 1 до 500 и сохранить настройку. Оба раздела используют одно значение.
+- В разделе «Синхронизация» можно задать минимальную длительность обычной диктовки для автоотправки. При включённой отправке 0 минут означает все диктовки.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.59/Dictation-3.2.59-AppleSilicon.zip" length="55463213" type="application/octet-stream" sparkle:edSignature="LCNOk0jNwPWf4c+kI/Exp1tHfyputeQcBLs2AYfajcale3RIQFbb73FxviFRmf/5smpcPXcm+DZ+KIWyT4RgBA=="></enclosure>
+        </item>
+        <item>
             <title>3.2.58</title>
             <pubDate>Mon, 07 Dec 2026 15:22:00 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,11 +29,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.58</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Компактная панель во время записи
+            <description sparkle:format="markdown"># Компактная панель во время записи
 
 - При нажатии кнопки записи основная панель сворачивается и с черновиком, и без него. После «Стоп» основная панель сразу возвращается, пока готовится итоговый текст.
 - У основной и компактной панелей тень стала мягче и ближе к скруглённому краю.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.58/Dictation-3.2.58-AppleSilicon.zip" length="55451592" type="application/octet-stream" sparkle:edSignature="r3ydtasxmCiVbIVVqtJP52lA40ooHgVRMIFUYgRiCZdOlPksz5wvu5ffR2gyCF8or0GesS3vgal+5kUXUK5RDg=="></enclosure>
         </item>
         <item>
@@ -1255,6 +1271,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ob9zMkbc3vyPIBXwP4cKHz6qX5mS8Mtu4PNVMoD2YGMPj9gR+ycBXpXV6BtCEbU4Mwxi5VFMsNO169Ccu0LiAg==
-length: 163666
+edSignature: vSinw8frCsaxuRyGLNUykBUCHgHTJ6AgsEwl8Pj1CH9x1m2mFeeg3raXbFttP6qA9MuxzC24x7NviBdQPCn6AQ==
+length: 165408
 -->
