@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.63</title>
+            <pubDate>Tue, 08 Dec 2026 20:43:33 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.63</sparkle:version>
+            <sparkle:shortVersionString>3.2.63</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Быстрый доступ к информации о программе
+
+- Кнопка «О программе и авторе» открывает раздел из нижней панели настроек.
+- Кнопки поддержки автора, Telegram и MAX видны при прокрутке текста об авторе.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.63/Dictation-3.2.63-AppleSilicon.zip" length="55493070" type="application/octet-stream" sparkle:edSignature="slIEOgY/1Y0bC+PdjyZGNhzcluIwrudNHqgWYY52qbOlgMEPNufTO9EH4WAuwe+AJ0RyZAr6UE0mLwh0xZCkAQ=="></enclosure>
+        </item>
+        <item>
             <title>3.2.62</title>
             <pubDate>Tue, 08 Dec 2026 19:55:35 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,11 +28,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.62</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# О программе и авторе
+            <description sparkle:format="markdown"># О программе и авторе
 
 - В настройках под «Обновлениями» появился раздел «О программе и авторе» с логотипом, номером версии, описанием приложения и рассказом об авторе.
 - Из раздела можно написать автору в Telegram или MAX и открыть страницу поддержки «Диктовки».
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.62/Dictation-3.2.62-AppleSilicon.zip" length="55493372" type="application/octet-stream" sparkle:edSignature="q2g3SgbTQ+q3tLKSKn0D39ANMohxlaCHFndhtyAsfAScnNs39IMYwVt5AoVWAsp8DvaXFeOSC2sakEKG6hHvAQ=="></enclosure>
         </item>
         <item>
@@ -1315,6 +1330,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wKEONN+AMw2uvKqk08xvA+gcGC94CGq2h/VYAQCY0ueoE0R3A6MW0v6yR64EEwuFrBptsUxYfwOlGFNelw+VCw==
-length: 169346
+edSignature: B0UXOzw6MSMerhN2O4uRjDDygOTB9fL6l9TsgGp17Cto0xwA5hOq13nebMr8hvKPWy5P7NtCLtdNBPF95PEXBw==
+length: 170583
 -->
