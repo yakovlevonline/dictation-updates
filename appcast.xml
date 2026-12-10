@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.66</title>
+            <pubDate>Thu, 10 Dec 2026 19:54:21 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.66</sparkle:version>
+            <sparkle:shortVersionString>3.2.66</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Единые имена записей и файлов
+
+- Диктовки, записи и транскрипции сохраняются с датой и временем в начале имени и меткой [PC] перед кодом записи.
+- В «Истории», «Транскрибации» и «Синхронизации» дата отображается отдельно. Записи в «Транскрибации» получают последовательные номера.
+- После остановки можно поменять название или оставить его как есть. Пустое поле при подтверждении сохраняет текущее имя.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.66/Dictation-3.2.66-AppleSilicon.zip" length="55503238" type="application/octet-stream" sparkle:edSignature="ap/blSId5PgSv5iWT+n31L+wRJn7AN9uhk2sT+81Ie9VP8Q/GlksSf9LnHg/FVydZOc70SfQs4sY33Hpe7YOAw=="></enclosure>
+        </item>
+        <item>
             <title>3.2.65</title>
             <pubDate>Thu, 10 Dec 2026 14:25:15 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,11 +29,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.65</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Сочетания клавиш и удержание
+            <description sparkle:format="markdown"># Сочетания клавиш и удержание
 
 - Правые Cmd, Ctrl и Option передаются macOS при переключении приложений и вкладок. Запись запускается при отдельном удержании выбранного модификатора.
 - Обработка удержания работает отдельно от интерфейса. После краткого сбоя клавиша переподключается без уведомления, если восстановление прошло успешно.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.65/Dictation-3.2.65-AppleSilicon.zip" length="58809759" type="application/octet-stream" sparkle:edSignature="vYZIRTixt1UqatFnhVf929o1uR2sjk+92Kj3w/ecNfzAtgDc50yLcDuufHdsoTq1yFYDzGU4QkPVpM/TlMP9Cg=="></enclosure>
         </item>
         <item>
@@ -1361,6 +1377,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wZdwG/m+x9yTkT/8+AykVbsuL/9QH2j5UJZu1VF3zKmo0/tBbPW1A408oww6meQjstOttcwKFnNQJiFMJDhDCw==
-length: 173665
+edSignature: 2lvlICksVGVTHaIhH0WSOjmOHGYf1W+BD87FnbOPohVL/kvzgzHj2bcGGl7WXgaR/P7wBe7phobufpXiRjvUDA==
+length: 175290
 -->
