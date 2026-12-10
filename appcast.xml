@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.65</title>
+            <pubDate>Thu, 10 Dec 2026 14:25:15 +0300</pubDate>
+            <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
+            <sparkle:version>3.2.65</sparkle:version>
+            <sparkle:shortVersionString>3.2.65</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Сочетания клавиш и удержание
+
+- Правые Cmd, Ctrl и Option передаются macOS при переключении приложений и вкладок. Запись запускается при отдельном удержании выбранного модификатора.
+- Обработка удержания работает отдельно от интерфейса. После краткого сбоя клавиша переподключается без уведомления, если восстановление прошло успешно.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.65/Dictation-3.2.65-AppleSilicon.zip" length="58809759" type="application/octet-stream" sparkle:edSignature="vYZIRTixt1UqatFnhVf929o1uR2sjk+92Kj3w/ecNfzAtgDc50yLcDuufHdsoTq1yFYDzGU4QkPVpM/TlMP9Cg=="></enclosure>
+        </item>
+        <item>
             <title>3.2.64</title>
             <pubDate>Tue, 08 Dec 2026 21:07:08 +0300</pubDate>
             <link>https://github.com/yakovlevonline/dictation-updates/releases/latest</link>
@@ -13,12 +28,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.64</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Помощь, блог и контакты автора
+            <description sparkle:format="markdown"># Помощь, блог и контакты автора
 
 - Имя автора в приветствии открывает его Telegram-блог. Само приветствие стало на один пункт крупнее.
 - В закреплённой строке полностью видны подписи «Написать в Telegram» и «Написать в MAX». Кнопка поддержки сохранила цветной фон и получила более лёгкий шрифт.
 - В нижней панели настроек появилась ссылка «Помощь», которая открывает страницу помощи в браузере.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.64/Dictation-3.2.64-AppleSilicon.zip" length="55495352" type="application/octet-stream" sparkle:edSignature="AzFw4DELgkPCodv/6f2wmhoS6CSd+eA8638N8DS/5GPRw9lkH9yTafQKidZvImTmUCa9+09BMsYmyet3tX8+Bg=="></enclosure>
         </item>
         <item>
@@ -1346,6 +1361,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YvxgJC84tKVdfBwTzkAMtXkTmXtUCa+wIsZiInBLMwwa2n5AjH5NWXU0plsfu02QEP0rQMffLZnuMlrimZJwAQ==
-length: 172173
+edSignature: wZdwG/m+x9yTkT/8+AykVbsuL/9QH2j5UJZu1VF3zKmo0/tBbPW1A408oww6meQjstOttcwKFnNQJiFMJDhDCw==
+length: 173665
 -->
