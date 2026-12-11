@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.68</title>
+            <pubDate>Sat, 01 Jan 2050 12:29:43 +0300</pubDate>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>3.2.68</sparkle:version>
+            <sparkle:shortVersionString>3.2.68</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Живая «Горка» в индикаторе записи
+
+- Высота «Горки» в круглом индикаторе меняется от слога к слогу. Центральный пик заметнее на громких акцентах.
+- В паузах индикатор быстро возвращается к ровной линии.
+- Обновление доступно по кнопке «Проверить обновления».
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.68/Dictation-3.2.68-AppleSilicon.zip" length="55585383" type="application/octet-stream" sparkle:edSignature="ksu39DpqkaLHmd9KgWgkMGKxb3MFHeb6KpV3tE0DhZi8rr6PNyOPEsZkPANSMscFbJSYxX//MD0Jn9+RQeBrCQ=="></enclosure>
+        </item>
+        <item>
             <title>3.2.67</title>
             <pubDate>Sat, 01 Jan 2050 12:29:43 +0300</pubDate>
             <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
@@ -13,13 +29,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.67</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Индикатор записи и выбор положения
+            <description sparkle:format="markdown"># Индикатор записи и выбор положения
 
 - У сферы появились схема экрана с девятью позициями, миниатюры стилей «Объёмный» и «Плоский» и отдельный цвет.
 - У «Горки» на обычной панели и в сфере выраженный центральный пик. В тишине сфера показывает ровную линию, а меню по наведению закрывается после отвода указателя.
 - При первом запуске можно выбрать минималистичную панель или сферу для горячих клавиш.
 - Версия доступна для ручной установки с этой страницы GitHub. Автоматические предложения обновиться отключены.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.67/Dictation-3.2.67-AppleSilicon.zip" length="55585170" type="application/octet-stream" sparkle:edSignature="2w7+LqVOSCbMnkq/XzoSby9PcMNwDB6LT6zpP5frcyxEyfXSQPkcYd8iUcQYKU0KOBylqC46VSWJGWczTouTDA=="></enclosure>
         </item>
         <item>
@@ -1394,6 +1410,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M+nDnIEf91RVeLn3FXHkZ83pzgHGFx9iouYbyg5XC97ftDsQgkEkBPnTaIV0hjP5+mfiTxhc4J8Kq1cLTYfsCA==
-length: 177099
+edSignature: yf6pK1/ohCB0mjgrnJgsU5tenenC6LnZU2cgc3t0dNp9pgdWbXQ6ruBct2uIEyYu5t1ned4XSURGDqZPkIxICg==
+length: 178450
 -->
