@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.69</title>
+            <pubDate>Sat, 01 Jan 2050 12:29:43 +0300</pubDate>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>3.2.69</sparkle:version>
+            <sparkle:shortVersionString>3.2.69</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Три новых стиля индикатора записи
+
+- В разделе «Внешний вид» появились «Аврора», «Пиксель» и «Призма». Каждый стиль по-своему реагирует на голос.
+- По умолчанию остаётся минималистичная панель. При первом включении визуального индикатора выбрана фиолетовая «Аврора».
+- При открытии и закрытии меню по клику или наведению сам индикатор остаётся на месте.
+- Обновление доступно по кнопке «Проверить обновления».
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.69/Dictation-3.2.69-AppleSilicon.zip" length="55620221" type="application/octet-stream" sparkle:edSignature="WHgCIcsf6WnNTa00e0W7pY6nA3UMAqA+3fj9HUVotYy+4gtmP+n4IWw+T+MyCJyRrN5YsFHwRsknYR8jd6tMBg=="></enclosure>
+        </item>
+        <item>
             <title>3.2.68</title>
             <pubDate>Sat, 01 Jan 2050 12:29:43 +0300</pubDate>
             <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
@@ -13,12 +30,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.68</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Живая «Горка» в индикаторе записи
+            <description sparkle:format="markdown"># Живая «Горка» в индикаторе записи
 
 - Высота «Горки» в круглом индикаторе меняется от слога к слогу. Центральный пик заметнее на громких акцентах.
 - В паузах индикатор быстро возвращается к ровной линии.
 - Обновление доступно по кнопке «Проверить обновления».
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.68/Dictation-3.2.68-AppleSilicon.zip" length="55585383" type="application/octet-stream" sparkle:edSignature="ksu39DpqkaLHmd9KgWgkMGKxb3MFHeb6KpV3tE0DhZi8rr6PNyOPEsZkPANSMscFbJSYxX//MD0Jn9+RQeBrCQ=="></enclosure>
         </item>
         <item>
@@ -1410,6 +1427,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yf6pK1/ohCB0mjgrnJgsU5tenenC6LnZU2cgc3t0dNp9pgdWbXQ6ruBct2uIEyYu5t1ned4XSURGDqZPkIxICg==
-length: 178450
+edSignature: jcAvTTI9l+TUmwhuWpPuBCxlU1oMf7K16kHTyU32LsnvGlwtFRz3t43gNfzJvRk7wtkkxGrLxhFFbZ9Psn2tAg==
+length: 180079
 -->
