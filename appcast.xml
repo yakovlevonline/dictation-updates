@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
         <item>
+            <title>3.2.75</title>
+            <pubDate>Sat, 01 Jan 2050 12:29:43 +0300</pubDate>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>3.2.75</sparkle:version>
+            <sparkle:shortVersionString>3.2.75</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Подсказки для транскрибации
+
+- Сократили подсказку для ссылок. Все ранее поддерживаемые ссылки по-прежнему работают.
+]]></description>
+            <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.75/Dictation-3.2.75-AppleSilicon.zip" length="55640580" type="application/octet-stream" sparkle:edSignature="9hPxWreZsOVDwGRhBADcJq67z1b3l5WOcNFoGCalJqxeDk+yQAobLx183BPl+AlwAqdA/5JgQ8/f/W03AUcjCg=="></enclosure>
+        </item>
+        <item>
             <title>3.2.74</title>
             <pubDate>Sat, 01 Jan 2050 12:29:43 +0300</pubDate>
             <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
@@ -13,11 +27,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>3.2.74</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Расшифровка Instagram Reels по ссылке
+            <description sparkle:format="markdown"># Расшифровка Instagram Reels по ссылке
 
 - Вставьте ссылку на общедоступный ролик Instagram в разделе «Транскрибация». Вход в аккаунт не требуется для роликов, открытых без авторизации.
 - Диктовка сначала ищет отдельную аудиодорожку, чтобы экономить трафик. Если дорожка недоступна или не читается, приложение попробует скачать видео со звуком.
-]]></description>
+</description>
             <enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.2.74/Dictation-3.2.74-AppleSilicon.zip" length="55640568" type="application/octet-stream" sparkle:edSignature="JI2lvAqv+Us5zHJkLNvhxEDpY3H+apiuBarNQGJwggrQdyHu+x62KT2YPWnrB72RGF1/HHlwUEdAJvq8ZDl8CQ=="></enclosure>
         </item>
         <item>
@@ -1506,6 +1520,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hsUYr5vBR4j025NB3wK3sHDTWYVjecqjXBkQOo/Hs/+MGRwo8kQv8rPeREAh/83kLcHr0flV2ZhkjVNbT5S8Cg==
-length: 188523
+edSignature: os9aPkeNmNjRF4V3OUV1+/eod4SOVZX4j/LixBblRbYgGPfEXdY/7/KUQMtQf4qksvIdfRw045l1ycVWKNDECQ==
+length: 189617
 -->
