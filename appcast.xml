@@ -5,7 +5,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Диктовка — обновления</title>
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
-        <item><title>3.3.3</title><pubDate>Tue, 29 Dec 2026 22:24:53 GMT</pubDate><sparkle:version>3.3.3</sparkle:version><sparkle:shortVersionString>3.3.3</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Модели голосов и ход транскрибации
+        <item><title>3.3.4</title><pubDate>Tue, 29 Dec 2026 23:12:30 GMT</pubDate><sparkle:version>3.3.4</sparkle:version><sparkle:shortVersionString>3.3.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Длительность и ход разделения голосов
+
+- В очереди видна длительность аудио, в том числе во время разделения голосов.
+- Поиск границ реплик и разделение голосов показаны отдельно. Когда модель начинает сообщать число фрагментов, появляются процент и примерное время до конца этапа.
+- При уточнении реплик в GigaAM видно, сколько минут и секунд аудио уже обработано.
+</description><enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.3.4/Dictation-3.3.4-AppleSilicon.zip" length="56677185" type="application/octet-stream" sparkle:edSignature="jr3Zisdo83owqwofvvJn4JnanqlBp2RT7cW5hMgs7QUAac52uHn2/3OoF7jRA957doPA/zF6sl/4GdGBtjc9Ag=="></enclosure></item><item><title>3.3.3</title><pubDate>Tue, 29 Dec 2026 22:24:53 GMT</pubDate><sparkle:version>3.3.3</sparkle:version><sparkle:shortVersionString>3.3.3</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Модели голосов и ход транскрибации
 
 - В транскрибации можно загрузить CAM++ или TitaNet Small, выбрать «Авто» или от 2 до 8 участников. Готовая разметка сохраняется отдельно.
 - Очередь и история показывают модель речи, язык, параметры разделения голосов и статистику задания. Добавлен прогресс для обработки реплик.
@@ -1536,6 +1541,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 76fsc3LRyrzfprwShTjdEwPmVctzMqDiEDeVdMuHm2mxu3SGgkuFxyrRwlhSE6H7PsJQeC5HoqxZYn6F0hHFDg==
-length: 195809
+edSignature: kMpFcF3iDx816Uwd7/f+dZFb3lWubJvbVkEgz0L/eyg0aQbChh7U8Zq0UunlDKNqPYBRNdtLuYPq/lcUNEwBBQ==
+length: 197138
 -->
