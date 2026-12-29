@@ -5,7 +5,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Диктовка — обновления</title>
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
-        <item><title>3.3.1</title><pubDate>Tue, 29 Dec 2026 19:58:05 GMT</pubDate><sparkle:version>3.3.1</sparkle:version><sparkle:shortVersionString>3.3.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Вставка при голосовом наборе
+        <item><title>3.3.2</title><pubDate>Tue, 29 Dec 2026 21:38:40 GMT</pubDate><sparkle:version>3.3.2</sparkle:version><sparkle:shortVersionString>3.3.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># TinyASR и разметка голосов
+
+- В списке моделей появилась экспериментальная TinyASR для русской диктовки на Apple Silicon с macOS 14. Выбранная ранее модель сохраняется.
+- В транскрибации можно включить разметку голосов для новых записей. Выберите «Авто» или укажите от двух до восьми участников. Если знаете число голосов, лучше указать его вручную.
+- Текст по голосам сохраняется отдельным локальным TXT рядом с исходной расшифровкой и таймкодами. Номера спикеров могут меняться между записями.
+</description><enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.3.2/Dictation-3.3.2-AppleSilicon.zip" length="56652418" type="application/octet-stream" sparkle:edSignature="EFk+Gp1gSgWpfxKQQzvsQEBJsvy/kW7VdouERrkJ9n4NkvlyzXhFctlEXLLh5lfWbrrpQcq1tnlAn1gcePsKBA=="></enclosure></item><item><title>3.3.1</title><pubDate>Tue, 29 Dec 2026 19:58:05 GMT</pubDate><sparkle:version>3.3.1</sparkle:version><sparkle:shortVersionString>3.3.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Вставка при голосовом наборе
 
 - При сбое вставки на панели появляется черновик. Кнопка ↻ повторно проверяет поле и помогает продолжить голосовой набор.
 - Если фразы ещё не отправлялись, при остановке пробуем вставить готовый текст туда, где стоит курсор.
@@ -1526,6 +1531,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: z6GH+4c88s2D9qja0HdQ6V+L3ct7OR7vz6or8DdxTNsCdOPleL9n9bORr/Ctw4WatrVBz1INSXrLe+S+l+kwAQ==
-length: 192875
+edSignature: QPWtdajRCK9ABuk3ym4FXW6WggRHQgpmyrVcjz0SGFAlKE6e75y6XoSn2JdvEtMEQsRQRp/KbTlIPOREgBVmCg==
+length: 194417
 -->
