@@ -5,7 +5,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Диктовка — обновления</title>
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
-        <item><title>3.3.0</title><pubDate>Tue, 29 Dec 2026 16:49:14 GMT</pubDate><sparkle:version>3.3.0</sparkle:version><sparkle:shortVersionString>3.3.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Голосовой набор
+        <item><title>3.3.1</title><pubDate>Tue, 29 Dec 2026 19:58:05 GMT</pubDate><sparkle:version>3.3.1</sparkle:version><sparkle:shortVersionString>3.3.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Вставка при голосовом наборе
+
+- При сбое вставки на панели появляется черновик. Кнопка ↻ повторно проверяет поле и помогает продолжить голосовой набор.
+- Если фразы ещё не отправлялись, при остановке пробуем вставить готовый текст туда, где стоит курсор.
+- Если вставка недоступна, текст можно вставить через ⌘V. Уже подтверждённые фразы повторно не отправляются. После успешной вставки буфер обмена остаётся прежним.
+</description><enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.3.1/Dictation-3.3.1-AppleSilicon.zip" length="55667043" type="application/octet-stream" sparkle:edSignature="9rCxPt0UmchDdGOXCZn/9kEjeuJbSEjhpCPhrpRJjjCHms2OCGR3iWd1c5lIBv/p2Dw4ob6w2llrO+pbWCxRAw=="></enclosure></item><item><title>3.3.0</title><pubDate>Tue, 29 Dec 2026 16:49:14 GMT</pubDate><sparkle:version>3.3.0</sparkle:version><sparkle:shortVersionString>3.3.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Голосовой набор
 
 - GigaAM v4 может вставлять завершённые фразы прямо во время диктовки. Включите автовставку и нажмите на значок говорящего человека рядом с закреплением.
 - При смене поля вставка приостанавливается. Чтобы продолжить, вернитесь к исходному полю и нажмите кнопку ещё раз.
@@ -1521,6 +1526,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RkrArgFm8xuGrt9fZG41djqgdYW8yv6rv+efCneghd6HgMFKGTS2Mlnb/N1mwXUk8s+9mHpg1xU4SZop1bQ6BA==
-length: 191442
+edSignature: z6GH+4c88s2D9qja0HdQ6V+L3ct7OR7vz6or8DdxTNsCdOPleL9n9bORr/Ctw4WatrVBz1INSXrLe+S+l+kwAQ==
+length: 192875
 -->
