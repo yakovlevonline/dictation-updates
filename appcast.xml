@@ -5,7 +5,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Диктовка — обновления</title>
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
-        <item><title>3.3.4</title><pubDate>Tue, 29 Dec 2026 23:12:30 GMT</pubDate><sparkle:version>3.3.4</sparkle:version><sparkle:shortVersionString>3.3.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Длительность и ход разделения голосов
+        <item><title>3.3.5</title><pubDate>Tue, 29 Dec 2026 23:44:53 GMT</pubDate><sparkle:version>3.3.5</sparkle:version><sparkle:shortVersionString>3.3.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Продолжение транскрибации после закрытия
+
+- После перезапуска Диктовка продолжает распознавание файлов и загруженных записей с последнего сохранённого фрагмента.
+- Готовый текст, таймкоды и завершённое разделение голосов сохраняются. Если закрыть приложение во время самого разделения, заново запустится только этот этап и последующая обработка.
+- При уточнении реплик GigaAM продолжает с сохранённой позиции. После успешного сохранения результата временные данные удаляются.
+</description><enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.3.5/Dictation-3.3.5-AppleSilicon.zip" length="56680542" type="application/octet-stream" sparkle:edSignature="RlHOZxb5+/g7sitOUl4yFeUED2niST23kDigzMsUZAfEdpCSgoD4nyp/yBqzxtQEParzbUBXix3qrv7XU0RRAQ=="></enclosure></item><item><title>3.3.4</title><pubDate>Tue, 29 Dec 2026 23:12:30 GMT</pubDate><sparkle:version>3.3.4</sparkle:version><sparkle:shortVersionString>3.3.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Длительность и ход разделения голосов
 
 - В очереди видна длительность аудио, в том числе во время разделения голосов.
 - Поиск границ реплик и разделение голосов показаны отдельно. Когда модель начинает сообщать число фрагментов, появляются процент и примерное время до конца этапа.
@@ -1541,6 +1546,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kMpFcF3iDx816Uwd7/f+dZFb3lWubJvbVkEgz0L/eyg0aQbChh7U8Zq0UunlDKNqPYBRNdtLuYPq/lcUNEwBBQ==
-length: 197138
+edSignature: YaEWE/d8knqSY/lW9VDk0bVHdmTi9uYgJq1ekz2xZ1tXNoUMX6IiFR+tq/srhDJVDENSFgCFKxwbaQzZxtvHAw==
+length: 198684
 -->
