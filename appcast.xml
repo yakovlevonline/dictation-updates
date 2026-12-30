@@ -5,7 +5,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Диктовка — обновления</title>
         <link>https://github.com/yakovlevonline/dictation-updates/releases/latest/download/appcast.xml</link>
         <description>Подписанный канал обновлений Диктовки</description>
-        <item><title>3.3.5</title><pubDate>Tue, 29 Dec 2026 23:44:53 GMT</pubDate><sparkle:version>3.3.5</sparkle:version><sparkle:shortVersionString>3.3.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Продолжение транскрибации после закрытия
+        <item><title>3.3.6</title><pubDate>Wed, 30 Dec 2026 00:18:36 GMT</pubDate><sparkle:version>3.3.6</sparkle:version><sparkle:shortVersionString>3.3.6</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Реплики спикеров в окне записи
+
+- В записи с разделением голосов появилась вкладка «По голосам». Верхняя кнопка по-прежнему показывает TXT в Finder.
+- В очереди и в окне записи можно отдельно скопировать обычный текст или реплики с обозначениями спикеров.
+- В меню «…» и «Экспорт» можно сохранить реплики в TXT, Markdown и Word. В Markdown и Word имена спикеров выделены жирным.
+</description><enclosure url="https://github.com/yakovlevonline/dictation-updates/releases/download/v3.3.6/Dictation-3.3.6-AppleSilicon.zip" length="56696304" type="application/octet-stream" sparkle:edSignature="NyHGKS8KDGBEdgM7YTg02M3hpj4xCSZDfVvQTPMxCQ3Xahw8iZXpUVb6r7t2tRsGvOOFxDxtf9J5foNvUxcBAg=="></enclosure></item><item><title>3.3.5</title><pubDate>Tue, 29 Dec 2026 23:44:53 GMT</pubDate><sparkle:version>3.3.5</sparkle:version><sparkle:shortVersionString>3.3.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"># Продолжение транскрибации после закрытия
 
 - После перезапуска Диктовка продолжает распознавание файлов и загруженных записей с последнего сохранённого фрагмента.
 - Готовый текст, таймкоды и завершённое разделение голосов сохраняются. Если закрыть приложение во время самого разделения, заново запустится только этот этап и последующая обработка.
@@ -1546,6 +1551,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YaEWE/d8knqSY/lW9VDk0bVHdmTi9uYgJq1ekz2xZ1tXNoUMX6IiFR+tq/srhDJVDENSFgCFKxwbaQzZxtvHAw==
-length: 198684
+edSignature: UjQG1AermPbg9jFySwPL3KLXwW5gdrDyQk6nG9+qtrlTyMPXCeOIUt8SNtXSQlaX/YZTaTgHcxtroBaBgmfmDw==
+length: 200004
 -->
